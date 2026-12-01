@@ -1945,6 +1945,33 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
       #about .about-spec-item strong { font-size: 14px; }
       #about .about-portrait-caption { align-items: flex-start; flex-direction: column; gap: 5px; }
     }
+    /* Mobile editorial layout: headline, portrait, then biography */
+    @media (max-width: 700px) {
+      #about .about-editorial-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+      }
+      #about .about-editorial-copy,
+      #about .about-editorial-aside { display: contents; }
+      #about .about-kicker-row { grid-row: 1; }
+      #about .about-title-block { grid-row: 2; margin-bottom: 28px; }
+      #about .about-portrait-frame { grid-row: 3; width: 100%; }
+      #about .about-editorial-body { grid-row: 4; margin-top: 30px; }
+      #about .about-education { grid-row: 5; }
+      #about .about-meta { grid-row: 6; }
+      #about .about-quote { grid-row: 7; margin-top: 30px; }
+      #about .about-specifications-grid { grid-template-columns: 1fr; gap: 0; }
+      #about .about-spec-item {
+        padding: 15px 0;
+        border-bottom: 1px solid rgba(23,25,31,.12);
+      }
+      #about .about-spec-item:last-child { border-bottom: 0; }
+      #about .about-portrait-frame { box-shadow: 9px 9px 0 var(--lime); }
+    }
+    @media (max-width: 420px) {
+      #about .about-specifications-grid { grid-template-columns: 1fr; }
+    }
     @media (prefers-reduced-motion: reduce) {
       #about .about-portrait-image img, #about .about-contact-strip a { transition: none !important; }
       #about .about-portrait-frame:hover .about-portrait-image img, #about .about-contact-strip a:hover { transform: none !important; }
@@ -2034,7 +2061,7 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
           <div class="about-editorial-copy">
             <div class="about-kicker-row">
               <p class="mono eyebrow about-kicker">ABOUT ME / 01</p>
-              <span class="about-reference mono">PROFILE / BLANTYRE, MW</span>
+              <span class="about-reference mono">BLANTYRE, MALAWI</span>
             </div>
 
             <div class="about-title-block">
@@ -2092,8 +2119,8 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
 
         <div class="about-specifications">
           <div class="about-specifications-heading">
-            <span class="mono">AT A GLANCE / 02</span>
-            <span class="mono">PROFESSIONAL PROFILE</span>
+            <span class="mono">AT A GLANCE</span>
+            <span class="mono">PROFILE DETAILS</span>
           </div>
           <div class="about-specifications-grid">
             <div class="about-spec-item">
