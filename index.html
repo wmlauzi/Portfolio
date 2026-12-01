@@ -136,6 +136,7 @@
     .portrait-frame img { width: 100%; height: 100%; display: inline-block; object-fit: cover; object-position: 52% center; }
     /* General sections */
     .two-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .service-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .info-card { display: flex; flex-direction: column; padding: 26px; border: 1px solid var(--line); background: var(--card); }
     .info-card h3 { margin: 14px 0 8px; }
     .info-card p { margin: 0; color: var(--mute); font-size: 15px; }
@@ -1075,6 +1076,7 @@
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="#home">HOME</a>
         <a href="#about">ABOUT</a>
+        <a href="#services">SERVICES</a>
         <a href="#development">PROJECTS</a>
         <a href="#toolkit">SKILLS</a>
         <a class="nav-contact" href="#contact">CONTACT</a>
@@ -1148,9 +1150,58 @@
       </div>
     </section>
 
+    <section id="services" data-section-reveal>
+      <div class="wrap">
+        <p class="mono eyebrow">WHAT I CAN HELP WITH / 01</p>
+        <h2>Websites built around your business.</h2>
+        <p class="section-intro">Practical website services for businesses and organisations that want a clear, professional presence online.</p>
+
+        <div class="two-cards service-grid">
+          <article class="info-card">
+            <span class="service-label">01 / CORE SERVICE</span>
+            <h3>Business Website Design &amp; Development</h3>
+            <p>Professional, responsive websites that explain what your business does, showcase your services and make it easy for customers to get in touch.</p>
+            <ul class="service-list">
+              <li>Business and company websites</li>
+              <li>Service and portfolio pages</li>
+              <li>Mobile-friendly layouts</li>
+              <li>Contact and WhatsApp enquiries</li>
+            </ul>
+            <a class="button primary" href="#contact">Discuss a website <span class="project-arrow" aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="info-card">
+            <span class="service-label">02 / EXPANDING SERVICE</span>
+            <h3>WordPress Website Development</h3>
+            <p>WordPress websites for clients who want a familiar platform to manage pages and update website content. I’m currently expanding this service and taking on suitable, clearly scoped projects.</p>
+            <ul class="service-list">
+              <li>WordPress setup</li>
+              <li>Theme and page customisation</li>
+              <li>Essential pages and contact forms</li>
+              <li>Basic content management guidance</li>
+            </ul>
+            <a class="button" href="#contact">Discuss a WordPress site <span class="project-arrow" aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="info-card">
+            <span class="service-label">03 / WEBSITE SUPPORT</span>
+            <h3>Website Updates &amp; Maintenance</h3>
+            <p>Help keeping an existing small-business website accurate, presentable and working well as services and business information change.</p>
+            <ul class="service-list">
+              <li>Text and image updates</li>
+              <li>Page layout improvements</li>
+              <li>Basic bug fixes</li>
+              <li>Responsive display checks</li>
+            </ul>
+            <a class="button" href="#contact">Request website support <span class="project-arrow" aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="development" data-section-reveal>
       <div class="wrap">
-        <p class="mono eyebrow">SELECTED WORK / 01–02</p>
+        <p class="mono eyebrow">SELECTED WORK / 02</p>
         <h2>Projects built to be useful.</h2>
         <p class="section-intro">Business websites and modern web projects shaped around practical needs.</p>
 
@@ -1326,7 +1377,7 @@
       </div>
       <nav class="footer-nav" aria-label="Footer navigation">
         <p class="footer-heading">Explore</p>
-        <a href="#home">Home</a><a href="#about">About</a><a href="#development">Projects</a><a href="#toolkit">Skills</a><a href="#contact">Contact</a>
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#development">Projects</a><a href="#toolkit">Skills</a><a href="#contact">Contact</a>
       </nav>
       <div class="footer-contact">
         <p class="footer-heading">Have a project or question?</p>
