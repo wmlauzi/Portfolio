@@ -18,6 +18,16 @@ This portfolio is designed to introduce my work to potential clients, internship
 
 The site uses a responsive, custom-built frontend and is deployed on Vercel.
 
+## Featured Work
+
+Selected website projects from my portfolio:
+
+| MIZU Industrial | KESO Cleaning Services | SplashWay Car Wash |
+| --- | --- | --- |
+| [![MIZU Industrial website preview](assets/images/projects/mizu-industrial-website.png)](https://wanangwamlauzi.vercel.app/) | [![KESO Cleaning Services website preview](assets/images/projects/keso-cleaning-services.jpg)](https://wanangwamlauzi.vercel.app/) | [![SplashWay Car Wash website preview](assets/images/projects/splashway-car-wash.jpg)](https://wanangwamlauzi.vercel.app/) |
+
+These previews are stored in the repository under `assets/images/projects/`.
+
 ## What You'll Find
 
 - **Introduction:** An overview of my background and current professional focus.
