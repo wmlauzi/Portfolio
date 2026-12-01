@@ -2092,6 +2092,8 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
     #home .home-lede strong { font-weight:700; }
     #home .home-supporting-copy { max-width:590px; margin:0; color:var(--home-muted); font:400 14px/1.85 var(--home-sans); }
     #home .home-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+    #home .home-cv-placeholder { cursor:not-allowed; opacity:.62; gap:8px; }
+    #home .home-cv-note { font:600 9px/1.2 var(--home-mono); letter-spacing:.06em; }
     #home .home-button { display:inline-flex; min-height:52px; align-items:center; justify-content:center; gap:16px; padding:14px 20px; text-decoration:none; font:600 10px/1.4 var(--home-label); letter-spacing:.12em; transition:background .2s,color .2s,transform .2s; }
     #home .home-button-primary { background:var(--home-ink); color:#fff; border:1px solid var(--home-ink); }
     #home .home-button-primary:hover { background:var(--home-lime); color:var(--home-ink); }
@@ -2383,6 +2385,7 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
           <div class="home-actions">
             <a class="home-button home-button-primary" href="#development">EXPLORE SELECTED WORK <span aria-hidden="true">→</span></a>
             <a class="home-button home-button-secondary" href="#contact">INTERNSHIP &amp; PROJECT ENQUIRIES <span aria-hidden="true">↗</span></a>
+            <span class="home-button home-button-secondary home-cv-placeholder" aria-disabled="true" title="CV PDF coming soon">VIEW MY CV <span class="home-cv-note">COMING SOON</span></span>
           </div>
           <div class="home-social-row">
             <span class="home-social-label">FIND ME ONLINE</span>
