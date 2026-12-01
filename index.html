@@ -1553,27 +1553,24 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
       #toolkit .tools-group-note { min-height: 0; margin-bottom: 14px; }
     }
 
-    /* Stack the home content vertically: text first, portrait underneath. */
-    #home {
-      min-height: auto !important;
-      padding: 132px 0 76px !important;
-    }
-    #home .hero {
-      display: grid !important;
-      grid-template-columns: minmax(0, 1fr) !important;
-      align-items: start !important;
-      gap: 38px !important;
-    }
-    #home .hero > div:first-child { order: 0 !important; }
-    #home .hero > div:last-child { order: 1 !important; }
-    #home .portrait-frame {
-      width: min(100%, 360px) !important;
-      margin: 0 auto !important;
-    }
+    /* On mobile, place the portrait below the complete hero text. */
     @media (max-width: 700px) {
-      #home { padding: 112px 0 56px !important; }
-      #home .hero { gap: 28px !important; }
-      #home .portrait-frame { width: min(82%, 320px) !important; }
+      #home {
+        min-height: auto !important;
+        padding: 112px 0 56px !important;
+      }
+      #home .hero {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        align-items: start !important;
+        gap: 28px !important;
+      }
+      #home .hero > div:first-child { order: 0 !important; }
+      #home .hero > div:last-child { order: 1 !important; }
+      #home .portrait-frame {
+        width: min(82%, 320px) !important;
+        margin: 0 auto !important;
+      }
     }
 </style>
 </head>
