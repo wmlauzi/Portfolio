@@ -1,6 +1,6 @@
 # Wanangwa Mlauzi — Portfolio
 
-Personal portfolio showcasing web development projects, practical agritech products, technical capabilities and ways to get in touch.
+Personal portfolio for Wanangwa Mlauzi, a web developer focused on professional business websites, WordPress website services and practical agritech systems.
 
 ## Built with
 
@@ -25,6 +25,13 @@ Import this repository into Vercel and deploy it as a static site:
 - Root directory: repository root
 
 The `index.html` file is at the repository root. Keep the `assets/` directory alongside it so profile and project images continue to load. The root-level `404.html` provides a branded not-found page.
+
+## Professional focus
+
+- Business website design and development
+- WordPress website design and development
+- Modern frontend development and web applications
+- Agritech systems and digital agriculture products
 
 ## Selected work
 
