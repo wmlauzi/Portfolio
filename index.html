@@ -276,6 +276,21 @@
     .skill-list li { border: 1px solid var(--line); padding: 4px 9px; font: 11px var(--mono); }
     .about-copy { max-width: 760px; }
     .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+    #contact h2 { max-width: 12ch; margin-bottom: 22px; font-size: clamp(40px, 5.5vw, 66px); }
+    #contact .contact-cta > p:not(.mono) { max-width: 48ch; color: var(--darkmute); }
+    #contact .contact-cta a { color: var(--darkfg); text-decoration-color: var(--lime); text-underline-offset: 4px; }
+    #contact form { gap: 18px; padding: 26px; border: 1px solid rgba(244,240,232,.2); background: rgba(255,255,255,.025); }
+    #contact label { color: var(--darkfg); gap: 8px; }
+    #contact input, #contact textarea, #contact select {
+      min-height: 48px; padding: 12px 13px; border: 1px solid rgba(244,240,232,.28);
+      border-radius: 0; color: var(--darkfg); background: #20232b; font: 14px/1.5 var(--body);
+    }
+    #contact textarea { min-height: 130px; resize: vertical; }
+    #contact select { color-scheme: dark; }
+    #contact input::placeholder, #contact textarea::placeholder { color: #a4a7ae; opacity: 1; }
+    #contact form .button { justify-self: start; cursor: pointer; }
+    #contact .form-note { margin: 0; color: var(--darkmute); font-size: 12px; }
+    #contact .form-status { margin: 0; }
     .contact-location { color: var(--darkmute); }
     form { display: grid; gap: 14px; }
     label { display: grid; gap: 6px; font: 12px var(--mono); }
@@ -1359,11 +1374,42 @@
       </div>
     </section>
     <section class="dark-section" id="contact" data-section-reveal>
-      <div class="wrap contact-cta">
-        <p class="mono eyebrow">GET IN TOUCH</p>
-        <h2>Have a project or idea?</h2>
-        <p>Need a professional business website or a WordPress website? Let’s discuss your project.</p>
-        <a class="button primary" href="mailto:wbmlauzi@gmail.com">Email me <span class="project-arrow" aria-hidden="true">↗</span></a>
+      <div class="wrap">
+        <div class="contact-grid">
+          <div class="contact-cta">
+            <p class="mono eyebrow">START A CONVERSATION</p>
+            <h2>Have a project in mind?</h2>
+            <p>Tell me a little about your business and what you need your website to do. I’ll get back to you to discuss the next steps.</p>
+            <p class="contact-location">Based in Malawi · Available for remote projects</p>
+            <p class="form-note">Prefer email? <a href="mailto:wbmlauzi@gmail.com">wbmlauzi@gmail.com</a></p>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form id="contactForm">
+              <label for="contactName">Your name
+                <input id="contactName" name="name" type="text" autocomplete="name" placeholder="e.g. Jane Banda" required>
+              </label>
+              <label for="contactEmail">Email address
+                <input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              </label>
+              <label for="contactSubject">What do you need?
+                <select id="contactSubject" name="subject" required>
+                  <option value="">Select a service</option>
+                  <option value="Business website enquiry">Business website</option>
+                  <option value="WordPress website enquiry">WordPress website</option>
+                  <option value="Website updates and maintenance enquiry">Website updates or maintenance</option>
+                  <option value="Other project enquiry">Something else</option>
+                </select>
+              </label>
+              <label for="contactMessage">Tell me about your project
+                <textarea id="contactMessage" name="message" rows="5" placeholder="What does your business do, and what would you like your website to achieve?" required></textarea>
+              </label>
+              <button class="button primary" type="submit">Prepare email <span class="project-arrow" aria-hidden="true">↗</span></button>
+              <p class="form-note">This form opens your email application with your message ready to send. It does not submit or store your details on this website.</p>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
       </div>
     </section>
   </main>
