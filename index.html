@@ -2194,6 +2194,22 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
       #home .home-portrait-card:hover .home-portrait-image img, #home .home-button:hover { transform:none; }
     }
 
+
+    /* Mobile navigation for the editorial homepage */
+    .mobile-header-status, .mobile-bottom-nav { display:none; }
+    @media (max-width:700px) {
+      .mobile-header-status { display:inline-flex; align-items:center; gap:7px; padding:7px 9px; border-radius:2px; background:#f1ede5; color:#1c1c17; font:600 9px "Hanken Grotesk",Arial,sans-serif; letter-spacing:.1em; }
+      .mobile-header-status i { width:7px; height:7px; border-radius:50%; background:#668d16; }
+      .site-header .menu-toggle { display:none; }
+      .mobile-bottom-nav { position:fixed; z-index:60; right:0; bottom:0; left:0; display:flex; justify-content:space-around; align-items:center; min-height:64px; padding:6px 12px max(6px,env(safe-area-inset-bottom)); border-top:1px solid rgba(28,28,23,.1); background:rgba(253,249,241,.94); backdrop-filter:blur(16px); }
+      .mobile-bottom-nav a { display:flex; min-width:58px; min-height:46px; flex-direction:column; justify-content:center; align-items:center; gap:2px; color:#62625d; text-decoration:none; }
+      .mobile-bottom-nav a:first-child { color:#1c1c17; }
+      .mobile-bottom-nav a span { font:20px/1 "Plus Jakarta Sans",Arial,sans-serif; }
+      .mobile-bottom-nav a small { font:600 9px "Hanken Grotesk",Arial,sans-serif; letter-spacing:.1em; }
+      body { padding-bottom:70px; }
+      .back-top { bottom:82px; }
+    }
+
 </style>
 </head>
 
@@ -2225,6 +2241,7 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
     <div class="wrap nav">
       <a class="brand" href="#home">Wanangwa Mlauzi</a>
       <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <span class="mobile-header-status"><i aria-hidden="true"></i> AVAILABLE</span>
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="#home">HOME</a>
         <a href="#about">ABOUT</a>
@@ -2715,6 +2732,12 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
     </div>
   </footer>
 
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="#home" aria-label="Home"><span aria-hidden="true">⌂</span><small>HOME</small></a>
+    <a href="#development" aria-label="Projects"><span aria-hidden="true">▤</span><small>WORKS</small></a>
+    <a href="#about" aria-label="About"><span aria-hidden="true">◎</span><small>ABOUT</small></a>
+    <a href="#contact" aria-label="Contact"><span aria-hidden="true">↗</span><small>CONTACT</small></a>
+  </nav>
   <button class="back-top" id="backTop" type="button" aria-label="Back to top">
     <svg aria-hidden="true"><use href="#icon-up"></use></svg>
   </button>
