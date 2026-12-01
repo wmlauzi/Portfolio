@@ -40,7 +40,6 @@ The `index.html` file is at the repository root. Keep the `assets/` directory al
 - [MIZU INDUSTRIAL](https://mizu-cooking-solutions.vercel.app/)
 - [KESO Cleaning Services](https://kesomw.vercel.app/)
 - [SplashWay Car Wash](https://sparkle-shine-wash.vercel.app/)
-- [iNest Agro website](https://inestagro.vercel.app/)
 
 ## Contact and profiles
 
