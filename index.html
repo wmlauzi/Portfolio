@@ -1439,6 +1439,119 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
       display: inline-flex !important;
     }
 
+
+
+    /* Refined tools section: editorial category cards and compact technology chips. */
+    #toolkit .tools-block {
+      margin-top: clamp(58px, 8vw, 92px) !important;
+      padding-top: clamp(24px, 3vw, 34px) !important;
+      border-top: 1px solid var(--line) !important;
+    }
+    #toolkit .tools-heading {
+      align-items: end !important;
+      margin-bottom: 30px !important;
+      gap: 28px !important;
+    }
+    #toolkit .tools-kicker {
+      margin: 0 0 10px;
+      color: #78805f;
+      font: 10px/1.5 var(--mono);
+      letter-spacing: .12em;
+    }
+    #toolkit .tools-heading h3 {
+      max-width: 18ch;
+      font: 400 clamp(30px, 4vw, 46px)/1.04 var(--heading) !important;
+      letter-spacing: -.045em;
+    }
+    #toolkit .tools-heading > p {
+      max-width: 38ch;
+      margin: 0 0 3px;
+      color: var(--mute) !important;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+    #toolkit .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    #toolkit .tools-group {
+      position: relative;
+      min-height: 184px;
+      padding: 25px 22px 22px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.72);
+      transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+    }
+    #toolkit .tools-group::before {
+      content: attr(data-tool-index);
+      position: absolute;
+      top: 17px;
+      right: 19px;
+      color: rgba(23,25,31,.25);
+      font: 11px var(--mono);
+      letter-spacing: .04em;
+    }
+    #toolkit .tools-group::after {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 3px;
+      background: var(--lime);
+      transform: scaleY(0);
+      transform-origin: bottom;
+      transition: transform 220ms ease;
+    }
+    #toolkit .tools-group:hover {
+      transform: translateY(-4px);
+      border-color: rgba(23,25,31,.38);
+      box-shadow: 5px 5px 0 rgba(23,25,31,.07);
+    }
+    #toolkit .tools-group:hover::after { transform: scaleY(1); }
+    #toolkit .tools-group h4 {
+      max-width: 80%;
+      margin: 0 0 8px;
+      color: var(--ink) !important;
+      font: 600 15px/1.35 var(--heading);
+      letter-spacing: -.015em;
+      text-transform: none;
+    }
+    #toolkit .tools-group-note {
+      min-height: 40px;
+      margin: 0 0 18px;
+      color: var(--mute);
+      font-size: 12px;
+      line-height: 1.6;
+    }
+    #toolkit .tools-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    #toolkit .tools-list li {
+      padding: 6px 9px !important;
+      border: 1px solid rgba(23,25,31,.14) !important;
+      background: var(--paper) !important;
+      color: var(--ink) !important;
+      font: 10px/1.4 var(--mono);
+      transition: background 180ms ease, border-color 180ms ease;
+    }
+    #toolkit .tools-group:hover .tools-list li {
+      border-color: rgba(23,25,31,.24) !important;
+    }
+    @media (max-width: 900px) {
+      #toolkit .tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      #toolkit .tools-heading { align-items: flex-start !important; }
+      #toolkit .tools-grid { grid-template-columns: 1fr; gap: 11px; }
+      #toolkit .tools-group { min-height: 0; padding: 22px 19px 20px; }
+      #toolkit .tools-group-note { min-height: 0; margin-bottom: 14px; }
+    }
 </style>
 </head>
 
@@ -1716,40 +1829,48 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
 
         <section class="tools-block" aria-labelledby="toolsHeading">
           <header class="tools-heading">
-            <h3 id="toolsHeading">Tools I Use</h3>
-            <p>Development and delivery tools used across my projects.</p>
+            <div>
+              <p class="tools-kicker mono">MY WORKING TOOLKIT</p>
+              <h3 id="toolsHeading">Tools I use to bring ideas to life.</h3>
+            </div>
+            <p>A practical mix of web technologies and development tools I use across my projects.</p>
           </header>
           <div class="tools-grid">
-            <div class="tools-group">
+            <article class="tools-group" data-tool-index="01">
               <h4>Languages &amp; Web Technologies</h4>
+              <p class="tools-group-note">The foundations of the websites I build.</p>
               <ul class="tools-list">
                 <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>TypeScript</li>
               </ul>
-            </div>
-            <div class="tools-group">
+            </article>
+            <article class="tools-group" data-tool-index="02">
               <h4>Frameworks &amp; Libraries</h4>
+              <p class="tools-group-note">For building component-based interfaces.</p>
               <ul class="tools-list">
                 <li>React</li>
               </ul>
-            </div>
-            <div class="tools-group">
+            </article>
+            <article class="tools-group" data-tool-index="03">
               <h4>Content Management</h4>
+              <p class="tools-group-note">For flexible, editable business websites.</p>
               <ul class="tools-list">
                 <li>WordPress</li>
               </ul>
-            </div>
-            <div class="tools-group">
+            </article>
+            <article class="tools-group" data-tool-index="04">
               <h4>Development Workflow</h4>
+              <p class="tools-group-note">Tools for writing and managing code.</p>
               <ul class="tools-list">
                 <li>Visual Studio Code</li><li>Git</li><li>GitHub</li><li>npm</li>
               </ul>
-            </div>
-            <div class="tools-group">
+            </article>
+            <article class="tools-group" data-tool-index="05">
               <h4>Testing &amp; Deployment</h4>
+              <p class="tools-group-note">For checking and publishing projects.</p>
               <ul class="tools-list">
                 <li>Vitest</li><li>Vercel</li>
               </ul>
-            </div>
+            </article>
           </div>
         </section>
 
