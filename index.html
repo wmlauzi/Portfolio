@@ -1977,7 +1977,89 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
       #about .about-portrait-frame:hover .about-portrait-image img, #about .about-contact-strip a:hover { transform: none !important; }
     }
 
-  </style>
+  
+    /* Selected work — responsive editorial project gallery */
+    #development .selected-work { width:100%; }
+    #development .selected-work-ledger { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-bottom:12px; border-bottom:1px solid var(--line); color:var(--mute); font:11px/1.5 var(--mono); letter-spacing:.045em; }
+    #development .selected-work-ledger span:first-child { display:flex; align-items:center; gap:9px; color:var(--fg); }
+    #development .selected-work-ledger i { display:inline-block; width:9px; height:9px; background:var(--lime); }
+    #development .selected-work-intro { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(240px,.65fr); align-items:end; gap:clamp(28px,5vw,76px); padding:34px 0 46px; }
+    #development .selected-work-intro h2 { max-width:16ch; margin:12px 0 0; font:400 clamp(38px,5.2vw,68px)/1.06 "DM Serif Display",Georgia,serif; letter-spacing:-.035em; }
+    #development .selected-work-lede { max-width:43ch; margin:0 0 5px; color:var(--mute); font-size:15px; line-height:1.8; }
+    #development .selected-work-featured { display:grid; grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr); align-items:stretch; gap:clamp(26px,4vw,58px); padding:clamp(22px,3.2vw,46px); background:#eae6dc; border:1px solid var(--line); }
+    #development .selected-work-featured-copy { display:flex; min-width:0; flex-direction:column; align-items:flex-start; }
+    #development .selected-work-project-meta { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; width:100%; padding-bottom:12px; border-bottom:1px solid var(--line); color:var(--mute); font:10px/1.5 var(--mono); letter-spacing:.035em; }
+    #development .selected-work-status { padding:3px 7px; background:var(--lime); color:var(--ink); }
+    #development .selected-work-title-group { margin:24px 0 12px; }
+    #development .selected-work-title-group h3, #development .selected-work-card h3 { margin:0; color:var(--ink); font:600 clamp(28px,3.2vw,42px)/1.08 "DM Sans",Arial,sans-serif; letter-spacing:-.045em; }
+    #development .selected-work-title-group p, #development .selected-work-card-role { margin:9px 0 0; color:#526b2a; font:11px/1.6 var(--mono); letter-spacing:.04em; text-transform:uppercase; }
+    #development .selected-work-description { margin:0; color:#62645f; font-size:14px; line-height:1.75; }
+    #development .selected-work-details { display:grid; gap:11px; width:100%; margin:22px 0 0; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    #development .selected-work-details div { display:grid; grid-template-columns:minmax(90px,.65fr) minmax(0,1.35fr); gap:12px; }
+    #development .selected-work-details dt { color:var(--mute); font:10px/1.6 var(--mono); text-transform:uppercase; }
+    #development .selected-work-details dd { margin:0; color:var(--fg); font-size:12px; line-height:1.55; }
+    #development .selected-work-link { display:flex; width:100%; min-height:48px; align-items:center; justify-content:space-between; gap:12px; margin-top:auto; padding:13px 15px; border:1px solid var(--ink); background:var(--ink); color:var(--paper); font:11px/1.4 var(--mono); letter-spacing:.04em; text-decoration:none; transition:background .2s ease,color .2s ease,transform .2s ease; }
+    #development .selected-work-link:hover { background:var(--lime); color:var(--ink); transform:translateY(-2px); }
+    #development .selected-work-image, #development .selected-work-card-image { position:relative; display:block; min-width:0; overflow:hidden; aspect-ratio:16/10; background:#d9d6cd; text-decoration:none; }
+    #development .selected-work-image-featured { align-self:center; box-shadow:12px 12px 0 rgba(23,25,31,.07); }
+    #development .selected-work-image img, #development .selected-work-card-image img { display:block; width:100%; height:100%; object-fit:cover; object-position:top center; transition:transform .6s cubic-bezier(.2,.7,.2,1); }
+    #development .selected-work-image:hover img, #development .selected-work-card-image:hover img { transform:scale(1.035); }
+    #development .selected-work-image-caption { position:absolute; right:0; bottom:0; max-width:85%; padding:8px 10px; overflow:hidden; background:rgba(23,25,31,.88); color:#f4f0e8; font:9px/1.4 var(--mono); letter-spacing:.035em; text-overflow:ellipsis; white-space:nowrap; }
+    #development .selected-work-secondary-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; margin:54px 0 18px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+    #development .selected-work-secondary-heading .eyebrow { margin:0; }
+    #development .selected-work-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
+    #development .selected-work-card { display:flex; min-width:0; flex-direction:column; border:1px solid var(--line); background:#eae6dc; }
+    #development .selected-work-card-image { aspect-ratio:16/10; background:#d9d6cd; }
+    #development .selected-work-card-content { display:flex; flex:1; flex-direction:column; align-items:flex-start; padding:clamp(18px,2.3vw,28px); }
+    #development .selected-work-card .selected-work-project-meta { margin-bottom:20px; }
+    #development .selected-work-card h3 { font-size:clamp(24px,2.5vw,34px); }
+    #development .selected-work-card-role { margin:8px 0 12px; }
+    #development .selected-work-card .selected-work-description { margin-bottom:24px; }
+    #development .selected-work-card-footer { display:flex; width:100%; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-top:auto; padding-top:14px; border-top:1px solid var(--line); }
+    #development .selected-work-card-footer .mono { color:var(--mute); font-size:9px; }
+    #development .selected-work-text-link { display:inline-flex; min-height:40px; align-items:center; gap:8px; color:var(--ink); font:10px/1.4 var(--mono); text-decoration:none; border-bottom:1px solid var(--ink); }
+    #development .selected-work-text-link:hover { color:#526b2a; border-color:#526b2a; }
+    #development .selected-work-cta { display:flex; align-items:center; justify-content:space-between; gap:24px; margin-top:54px; padding:clamp(22px,3.2vw,40px); background:var(--ink); color:var(--paper); }
+    #development .selected-work-cta p { margin:0 0 9px; color:var(--lime); font:10px/1.5 var(--mono); letter-spacing:.06em; }
+    #development .selected-work-cta h3 { max-width:24ch; margin:0; font:400 clamp(22px,2.6vw,32px)/1.2 "DM Serif Display",Georgia,serif; }
+    #development .selected-work-cta > a { display:inline-flex; min-height:46px; flex:0 0 auto; align-items:center; justify-content:center; gap:10px; padding:11px 15px; background:var(--lime); color:var(--ink); font:10px/1.4 var(--mono); text-decoration:none; letter-spacing:.035em; transition:transform .2s ease; }
+    #development .selected-work-cta > a:hover { transform:translateY(-2px); }
+    @media (max-width:800px) {
+      #development .selected-work-intro { grid-template-columns:1fr; gap:16px; padding:28px 0 32px; }
+      #development .selected-work-intro h2 { max-width:18ch; }
+      #development .selected-work-featured { grid-template-columns:1fr; gap:22px; }
+      #development .selected-work-featured-copy { order:1; }
+      #development .selected-work-image-featured { order:0; }
+      #development .selected-work-grid { gap:16px; }
+      #development .selected-work-card-content { padding:18px; }
+    }
+    @media (max-width:600px) {
+      #development .selected-work-ledger { align-items:flex-start; flex-direction:column; gap:5px; font-size:9px; }
+      #development .selected-work-intro { padding:24px 0 28px; }
+      #development .selected-work-intro h2 { font-size:clamp(36px,10vw,48px); }
+      #development .selected-work-lede { font-size:14px; }
+      #development .selected-work-featured { padding:14px; gap:18px; }
+      #development .selected-work-image-featured { box-shadow:7px 7px 0 rgba(23,25,31,.07); }
+      #development .selected-work-title-group { margin:16px 0 10px; }
+      #development .selected-work-title-group h3 { font-size:29px; }
+      #development .selected-work-description { font-size:14px; }
+      #development .selected-work-details { margin-top:17px; padding:13px 0; }
+      #development .selected-work-details div { grid-template-columns:1fr; gap:2px; }
+      #development .selected-work-secondary-heading { align-items:flex-start; flex-direction:column; gap:4px; margin:38px 0 14px; }
+      #development .selected-work-grid { grid-template-columns:1fr; gap:18px; }
+      #development .selected-work-card-content { padding:17px; }
+      #development .selected-work-card h3 { font-size:27px; }
+      #development .selected-work-card-footer { align-items:flex-start; flex-direction:column; gap:7px; }
+      #development .selected-work-text-link { min-height:44px; }
+      #development .selected-work-cta { align-items:stretch; flex-direction:column; gap:18px; margin-top:38px; padding:22px 18px; }
+      #development .selected-work-cta > a { width:100%; min-height:48px; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      #development .selected-work-image img, #development .selected-work-card-image img, #development .selected-work-link, #development .selected-work-cta > a { transition:none; }
+      #development .selected-work-image:hover img, #development .selected-work-card-image:hover img, #development .selected-work-link:hover, #development .selected-work-cta > a:hover { transform:none; }
+    }
+
+</style>
 </head>
 
 <body>
@@ -2209,72 +2291,62 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
     </section>
 
     <section id="development" data-section-reveal>
-      <div class="wrap">
-        <p class="mono eyebrow">SELECTED WORK / 02</p>
-        <h2>Projects built to be useful.</h2>
-        <p class="section-intro">A selection of business websites designed to present services clearly and make it easier for customers to get in touch.</p>
-
-        <div id="web-projects" class="work-category">
-          <div class="collection-heading">
-            <span class="collection-toggle-copy">
-              <span class="collection-index">01 / WEB DEVELOPMENT</span>
-              <span class="collection-title">Selected website projects.</span>
-              <span class="collection-description">A closer look at business websites built around each organisation’s services, audience and customer journey.</span>
-              <span class="collection-preview">03 PROJECTS <span aria-hidden="true">·</span> BUSINESS &amp; COMPANY WEBSITES</span>
-            </span>
-            
-          </div>
-          <div class="projects web-projects" id="webProjects">
-            <article class="project-row" data-project-reveal>
-              <div class="project-media"><img src="assets/images/projects/mizu-industrial-website.png" alt="MIZU INDUSTRIAL website homepage presenting biomass energy, briquettes and cooking stoves." width="1366" height="768" loading="lazy" decoding="async"></div>
-              <div class="project-info">
-                <div class="project-tags"><span class="project-index">01 / 03</span><span class="project-status">Live website</span></div>
-                <h3>MIZU INDUSTRIAL</h3>
-                <p class="project-description">A company website for a business offering biomass-energy products, including briquettes and cooking stoves. The site gives visitors a clear introduction to the business and its product range.</p>
-                <div class="project-details">
-                  <p class="project-detail"><span>Website focus</span><span>Company and product presentation</span></p>
-                  <p class="project-detail"><span>Built around</span><span>Biomass-energy products and business information</span></p>
-                  <p class="project-detail"><span>Customer path</span><span>Explore the offering and make an enquiry</span></p>
-                </div>
-                <a class="project-link" href="https://mizu-cooking-solutions.vercel.app/" target="_blank" rel="noopener noreferrer">View live site <span class="project-arrow" aria-hidden="true">↗</span></a>
-              </div>
-            </article>
-            <article class="project-row" data-project-reveal>
-              <div class="project-media"><img src="assets/images/projects/keso-cleaning-services.jpg" alt="KESO Cleaning Services website showing its cleaning, catering and event decoration services." width="1280" height="960" loading="lazy" decoding="async"></div>
-              <div class="project-info">
-                <div class="project-tags"><span class="project-index">02 / 03</span><span class="project-status">Live website</span></div>
-                <h3>KESO Cleaning Services</h3>
-                <p class="project-description">A service-business website that brings KESO’s cleaning, catering and event-decoration offerings into one clear online presence, helping prospective customers understand the services available.</p>
-                <div class="project-details">
-                  <p class="project-detail"><span>Website focus</span><span>Multi-service business presentation</span></p>
-                  <p class="project-detail"><span>Built around</span><span>Cleaning, catering and event decoration</span></p>
-                  <p class="project-detail"><span>Customer path</span><span>Review services and start a WhatsApp enquiry</span></p>
-                </div>
-                <a class="project-link" href="https://kesomw.vercel.app/" target="_blank" rel="noopener noreferrer">View live site <span class="project-arrow" aria-hidden="true">↗</span></a>
-              </div>
-            </article>
-            <article class="project-row" data-project-reveal>
-              <div class="project-media"><img src="assets/images/projects/splashway-car-wash.jpg" alt="SplashWay Car Wash website showing its car wash services and WhatsApp enquiry option." width="1280" height="960" loading="lazy" decoding="async"></div>
-              <div class="project-info">
-                <div class="project-tags"><span class="project-index">03 / 03</span><span class="project-status">Live website</span></div>
-                <h3>SplashWay Car Wash</h3>
-                <p class="project-description">A focused website for a car-wash business, presenting its service offering in a simple format and giving potential customers a direct way to make contact.</p>
-                <div class="project-details">
-                  <p class="project-detail"><span>Website focus</span><span>Local service business presence</span></p>
-                  <p class="project-detail"><span>Built around</span><span>Car-wash services and key business information</span></p>
-                  <p class="project-detail"><span>Customer path</span><span>View services and enquire through WhatsApp</span></p>
-                </div>
-                <a class="project-link" href="https://sparkle-shine-wash.vercel.app/" target="_blank" rel="noopener noreferrer">View live site <span class="project-arrow" aria-hidden="true">↗</span></a>
-              </div>
-            </article>
-            
-          </div>
-        </div>
-
-        
+  <div class="wrap selected-work">
+    <div class="selected-work-ledger">
+      <span><i aria-hidden="true"></i> SELECTED WORKS / 02</span>
+      <span>WEB DEVELOPMENT · BLANTYRE, MALAWI</span>
+    </div>
+    <div class="selected-work-intro">
+      <div><p class="mono eyebrow">A SELECTION OF RECENT PROJECTS</p><h2>Websites designed to help businesses move forward.</h2></div>
+      <p class="selected-work-lede">A selection of business websites built to present services clearly, establish a professional online presence and make it easier for customers to connect.</p>
+    </div>
+    <div class="selected-work-featured">
+      <div class="selected-work-featured-copy">
+        <div class="selected-work-project-meta"><span>01 // BUSINESS WEBSITE</span><span class="selected-work-status">LIVE WEBSITE</span></div>
+        <div class="selected-work-title-group"><h3>MIZU INDUSTRIAL</h3><p>Business Website Design &amp; Development</p></div>
+        <p class="selected-work-description">A company website for a business offering biomass-energy products, including briquettes and cooking stoves. The site introduces the business and presents its product range in a clear, accessible way.</p>
+        <dl class="selected-work-details">
+          <div><dt>Website focus</dt><dd>Company and product presentation</dd></div>
+          <div><dt>Built around</dt><dd>Biomass-energy products and business information</dd></div>
+          <div><dt>Customer path</dt><dd>Explore the offering and make an enquiry</dd></div>
+        </dl>
+        <a class="selected-work-link" href="https://mizu-cooking-solutions.vercel.app/" target="_blank" rel="noopener noreferrer"><span>VISIT LIVE WEBSITE</span><span aria-hidden="true">↗</span></a>
       </div>
-    </section>
-<section id="toolkit" data-section-reveal>
+      <a class="selected-work-image selected-work-image-featured" href="https://mizu-cooking-solutions.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the MIZU INDUSTRIAL website">
+        <img src="assets/images/projects/mizu-industrial-website.png" alt="MIZU INDUSTRIAL website homepage presenting biomass energy products, briquettes and cooking stoves." width="1366" height="768" loading="lazy" decoding="async">
+        <span class="selected-work-image-caption">MIZU-COOKING-SOLUTIONS.VERCEL.APP</span>
+      </a>
+    </div>
+    <div class="selected-work-secondary-heading"><span class="mono eyebrow">02—03 / OTHER SELECTED PROJECTS</span><span class="mono eyebrow">BUSINESS &amp; SERVICE WEBSITES</span></div>
+    <div class="selected-work-grid">
+      <article class="selected-work-card">
+        <a class="selected-work-card-image" href="https://kesomw.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the KESO Cleaning Services website">
+          <img src="assets/images/projects/keso-cleaning-services.jpg" alt="KESO Cleaning Services website showing its cleaning, catering and event-decoration services." width="1280" height="960" loading="lazy" decoding="async"><span class="selected-work-image-caption">KESOMW.VERCEL.APP</span>
+        </a>
+        <div class="selected-work-card-content">
+          <div class="selected-work-project-meta"><span>02 // COMMERCIAL SERVICES</span><span>LIVE WEBSITE</span></div>
+          <h3>KESO Cleaning Services</h3><p class="selected-work-card-role">Service Business Website</p>
+          <p class="selected-work-description">A service-business website bringing KESO’s cleaning, catering and event-decoration offerings into one clear online presence, helping prospective customers understand the services available.</p>
+          <div class="selected-work-card-footer"><span class="mono">CLEANING · CATERING · EVENTS</span><a class="selected-work-text-link" href="https://kesomw.vercel.app/" target="_blank" rel="noopener noreferrer">VISIT WEBSITE <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+      <article class="selected-work-card">
+        <a class="selected-work-card-image" href="https://sparkle-shine-wash.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the SplashWay Car Wash website">
+          <img src="assets/images/projects/splashway-car-wash.jpg" alt="SplashWay Car Wash website presenting its car-wash services and customer enquiry options." width="1280" height="960" loading="lazy" decoding="async"><span class="selected-work-image-caption">SPARKLE-SHINE-WASH.VERCEL.APP</span>
+        </a>
+        <div class="selected-work-card-content">
+          <div class="selected-work-project-meta"><span>03 // AUTOMOTIVE &amp; RETAIL</span><span>LIVE WEBSITE</span></div>
+          <h3>SplashWay Car Wash</h3><p class="selected-work-card-role">Local Service Business Website</p>
+          <p class="selected-work-description">A focused website for a car-wash business, presenting its services and key business information while giving potential customers a direct way to make contact.</p>
+          <div class="selected-work-card-footer"><span class="mono">CAR WASH · LOCAL SERVICES</span><a class="selected-work-text-link" href="https://sparkle-shine-wash.vercel.app/" target="_blank" rel="noopener noreferrer">VISIT WEBSITE <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+    </div>
+    <div class="selected-work-cta"><div><p class="mono">HAVE A PROJECT IN MIND?</p><h3>Let’s build a website that works for your business.</h3></div><a href="#contact">START A CONVERSATION <span aria-hidden="true">↗</span></a></div>
+  </div>
+</section>
+
+    <section id="toolkit" data-section-reveal>
       <div class="wrap">
         <header class="skills-intro">
           <p class="mono eyebrow">CAPABILITIES / 03</p>
