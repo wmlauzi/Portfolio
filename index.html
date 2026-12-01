@@ -1425,12 +1425,18 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
     }
 
 
-    /* Keep project links visible without requiring hover or focus. */
+    /* Project content must never depend on hover, focus, or scroll-reveal state. */
+    .projects.web-projects .project-row .project-info,
+    .projects.web-projects .project-row .project-info > *,
     .projects.web-projects .project-row .project-info .project-link {
       opacity: 1 !important;
       visibility: visible !important;
       transform: none !important;
       clip-path: none !important;
+      animation: none !important;
+    }
+    .projects.web-projects .project-row .project-info .project-link {
+      display: inline-flex !important;
     }
 
 </style>
