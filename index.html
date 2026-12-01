@@ -2265,7 +2265,56 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
       .back-top { bottom:24px; }
     }
 
-</style>
+
+    /* Four clearly separated service offers */
+    .service-grid.service-grid-four {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 0 !important;
+    }
+    .service-grid-four .info-card,
+    .service-grid-four .info-card:first-child,
+    .service-grid-four .info-card:last-child {
+      min-width: 0;
+      padding: 30px clamp(18px, 3vw, 42px) 34px !important;
+      border: 0 !important;
+      border-right: 1px solid var(--line) !important;
+      border-bottom: 1px solid var(--line) !important;
+    }
+    .service-grid-four .info-card:nth-child(2n) {
+      border-right: 0 !important;
+      padding-right: 0 !important;
+    }
+    .service-grid-four .info-card:nth-child(2n + 1) {
+      padding-left: 0 !important;
+    }
+    .service-grid-four .info-card:nth-child(n + 3) {
+      border-bottom: 0 !important;
+    }
+    .service-grid-four .info-card h3 {
+      max-width: 16ch;
+      margin: 22px 0 14px !important;
+    }
+    .service-grid-four .info-card p {
+      max-width: 54ch;
+      min-height: 5.4em;
+    }
+    .service-grid-four .service-list {
+      margin: 18px 0 28px !important;
+    }
+    @media (max-width: 640px) {
+      .service-grid.service-grid-four { grid-template-columns: 1fr !important; }
+      .service-grid-four .info-card,
+      .service-grid-four .info-card:first-child,
+      .service-grid-four .info-card:last-child {
+        padding: 26px 0 !important;
+        border-right: 0 !important;
+        border-bottom: 1px solid var(--line) !important;
+      }
+      .service-grid-four .info-card:last-child { border-bottom: 0 !important; }
+      .service-grid-four .info-card p { min-height: 0; }
+    }
+
+  </style>
 </head>
 
 <body>
@@ -2503,44 +2552,58 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
         <h2>Websites built around your business.</h2>
         <p class="section-intro">A focused set of services for businesses that need a stronger, more useful presence online.</p>
 
-        <div class="two-cards service-grid">
+        <div class="two-cards service-grid service-grid-four">
           <article class="info-card">
-<span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8M12 17v4M8 9l-2 2 2 2M16 9l2 2-2 2"/></svg></span>
-            <span class="service-label">01 / CUSTOM WEB DEVELOPMENT</span>
-            <h3>Custom Web Development</h3>
-            <p>Purpose-built websites created with frontend technologies, shaped around your business, audience and goals rather than a one-size-fits-all template.</p>
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8M12 17v4M8 9l-2 2 2 2M16 9l2 2-2 2"/></svg></span>
+            <span class="service-label">01 / BUSINESS WEBSITE DEVELOPMENT</span>
+            <h3>Business Websites</h3>
+            <p>Professional websites that introduce your business, explain what you offer and give customers a clear way to get in touch.</p>
             <ul class="service-list">
-              <li>Business and company websites</li>
-              <li>Landing pages and portfolio websites</li>
+              <li>Company and small-business websites</li>
+              <li>Service and portfolio pages</li>
               <li>Responsive layouts for mobile and desktop</li>
-              <li>Custom page sections and user interfaces</li>
+              <li>Clear contact and enquiry paths</li>
             </ul>
-            <a class="button primary" href="#contact">Discuss a custom website <span class="project-arrow" aria-hidden="true">↗</span></a>
+            <a class="button primary" href="#contact">Discuss a business website <span class="project-arrow" aria-hidden="true">↗</span></a>
           </article>
 
           <article class="info-card">
-<span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21V5.5Z"/><path d="M4 6h13M8 10h8M8 14h6"/></svg></span>
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21V5.5Z"/><path d="M4 6h13M8 10h8M8 14h6"/></svg></span>
             <span class="service-label">02 / WORDPRESS DEVELOPMENT</span>
-            <h3>WordPress Development</h3>
-            <p>WordPress websites that give you a practical way to manage your business pages and update your content as your organisation grows.</p>
+            <h3>WordPress Websites</h3>
+            <p>Editable websites built with WordPress, giving you a practical way to manage your pages and keep your business information up to date.</p>
             <ul class="service-list">
-              <li>WordPress installation and setup</li>
+              <li>WordPress setup and configuration</li>
               <li>Theme setup and customization</li>
-              <li>Page creation and plugin configuration</li>
+              <li>Page building and plugin configuration</li>
               <li>Contact forms and content editing guidance</li>
             </ul>
             <a class="button" href="#contact">Discuss a WordPress site <span class="project-arrow" aria-hidden="true">↗</span></a>
           </article>
 
           <article class="info-card">
-<span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 9A7 7 0 0 1 18 6l2 6M4 12l2 6a7 7 0 0 0 11.9-3"/></svg></span>
-            <span class="service-label">03 / WEBSITE SUPPORT</span>
-            <h3>Website Updates &amp; Maintenance</h3>
-            <p>Help keeping an existing small-business website accurate, presentable and working well as services and business information change.</p>
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h5M8 16h8"/></svg></span>
+            <span class="service-label">03 / LANDING PAGE DEVELOPMENT</span>
+            <h3>Landing Pages</h3>
+            <p>Focused pages for a specific service, product or campaign, designed to communicate the key message and guide visitors towards one clear next step.</p>
             <ul class="service-list">
-              <li>Text and image updates</li>
+              <li>Product and service landing pages</li>
+              <li>Campaign and promotional pages</li>
+              <li>Focused calls to action</li>
+              <li>Mobile-friendly page layouts</li>
+            </ul>
+            <a class="button" href="#contact">Plan a landing page <span class="project-arrow" aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="info-card">
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 9A7 7 0 0 1 18 6l2 6M4 12l2 6a7 7 0 0 0 11.9-3"/></svg></span>
+            <span class="service-label">04 / WEBSITE SUPPORT</span>
+            <h3>Website Updates &amp; Maintenance</h3>
+            <p>Practical help keeping an existing website accurate, presentable and useful as your business information and needs change.</p>
+            <ul class="service-list">
+              <li>Text, image and content updates</li>
               <li>Page layout improvements</li>
-              <li>Basic bug fixes</li>
+              <li>Basic website fixes</li>
               <li>Responsive display checks</li>
             </ul>
             <a class="button" href="#contact">Request website support <span class="project-arrow" aria-hidden="true">↗</span></a>
@@ -2549,7 +2612,7 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
       </div>
     </section>
 
-    <section id="development" data-section-reveal>
+    <section id="development"    <section id="development" data-section-reveal>
   <div class="wrap selected-work">
     <div class="selected-work-ledger">
       <span><i aria-hidden="true"></i> SELECTED WORKS / 02</span>
