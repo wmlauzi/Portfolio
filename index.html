@@ -42,7 +42,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -1200,7 +1200,7 @@
   --dark: #1b201a;
   --dark-muted: #b7bbae;
   --font-body: "DM Sans", "Helvetica Neue", Arial, sans-serif;
-  --font-display: "Georgia", "Times New Roman", serif;
+  --font-display: "DM Serif Display", Georgia, "Times New Roman", serif;
 }
 html { scroll-behavior: smooth; scroll-padding-top: 92px; }
 body { background: var(--paper) !important; color: var(--ink) !important; font-family: var(--font-body) !important; }
@@ -1330,6 +1330,50 @@ footer, .site-footer { background: #11150f !important; color: var(--paper) !impo
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+
+/* Final visual-system refinements */
+:root {
+  --font-body: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "DM Serif Display", Georgia, "Times New Roman", serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+}
+body { font-family: var(--font-body) !important; }
+h1, h2, h3, .brand, .footer-name { font-family: var(--font-display) !important; }
+.mono, .eyebrow, .service-label, .collection-index, .collection-preview,
+.project-detail span:first-child, .footer-heading, .footer-nav a { font-family: var(--font-mono) !important; }
+:focus-visible { outline: 2px solid #788d3d !important; outline-offset: 4px !important; }
+a { text-underline-offset: 4px; }
+#about { background: var(--dark) !important; }
+#about .about-paragraphs p { max-width: 39ch; }
+#services, #development { background: var(--paper) !important; }
+#toolkit { background: var(--paper-deep) !important; }
+.collection-controls { display: none !important; }
+.projects.web-projects { align-items: stretch !important; }
+.project-row { height: 100%; }
+.project-info { display: flex; flex-direction: column; align-items: flex-start; flex: 1; }
+.project-description { min-height: 5.2em; }
+.project-details { width: 100%; margin-top: auto !important; }
+.project-link { margin-top: 18px !important; }
+.project-status { display: inline-flex; align-items: center; padding: 5px 8px; }
+.footer-name { font-size: clamp(30px,4vw,46px) !important; font-weight: 400 !important; }
+.footer-role { color: var(--accent) !important; }
+footer { padding-top: clamp(58px,8vw,90px) !important; }
+.footer-nav a { width: fit-content; transition: color .2s ease, transform .2s ease; }
+.footer-nav a:hover { transform: translateX(3px); }
+.back-top { display: grid !important; }
+@media (max-width: 900px) {
+  .project-description { min-height: 0; }
+}
+@media (max-width: 640px) {
+  .hero h1 { font-size: clamp(58px,16vw,88px) !important; }
+  .portrait-frame { margin-inline: auto !important; }
+  .about-meta { flex-wrap: wrap; }
+  .project-row { height: auto; }
+  .footer-inner { grid-template-columns: 1fr 1fr !important; gap: 28px !important; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-bottom { flex-wrap: wrap; }
 }
 
 </style>
