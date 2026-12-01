@@ -45,19 +45,9 @@ if (revealSections.length && !prefersReducedMotion && "IntersectionObserver" in 
   revealSections.forEach((section) => sectionObserver.observe(section));
 }
 
-if (projectRows.length && !prefersReducedMotion && "IntersectionObserver" in window) {
-  document.documentElement.classList.add("has-project-motion");
-  const projectObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("is-visible");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { root: null, threshold: 0.12 });
+// Project descriptions and live-site links stay visible at all times.
+// Do not apply the old scroll-reveal opacity animation to project cards.
 
-  projectRows.forEach((row) => projectObserver.observe(row));
-}
 
 
 document.querySelectorAll("[data-subject]").forEach((link) => {
