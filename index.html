@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Wanangwa Mlauzi is a Malawi-based web developer building professional business websites and expanding into WordPress website services.">
+  <meta name="description" content="Wanangwa Mlauzi is a web developer in Malawi creating professional business websites, WordPress websites and responsive digital experiences.">
   <link rel="canonical" href="https://wanangwamlauzi.vercel.app/">
-  <meta name="theme-color" content="#17191f">
+  <meta name="theme-color" content="#f4f1e9">
   <meta name="author" content="Wanangwa Mlauzi">
   <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
@@ -1188,7 +1188,151 @@
       .project-row:hover { transform:none; }
     }
 
-  </style>
+  
+/* ── Editorial portfolio redesign ── */
+:root {
+  --paper: #f4f1e9;
+  --paper-deep: #eae6dc;
+  --ink: #171914;
+  --muted: #66695f;
+  --line: rgba(23,25,20,.18);
+  --accent: #d7f36a;
+  --dark: #1b201a;
+  --dark-muted: #b7bbae;
+  --font-body: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Georgia", "Times New Roman", serif;
+}
+html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+body { background: var(--paper) !important; color: var(--ink) !important; font-family: var(--font-body) !important; }
+::selection { background: var(--accent); color: var(--ink); }
+.wrap { width: min(1240px, calc(100% - 9vw)) !important; }
+.site-header { background: rgba(244,241,233,.92) !important; border-bottom: 1px solid var(--line) !important; backdrop-filter: blur(16px); }
+.nav { min-height: 78px !important; }
+.brand { font-family: var(--font-display) !important; font-size: 22px !important; letter-spacing: -.06em !important; font-weight: 700 !important; color: var(--ink) !important; }
+.nav-links { gap: clamp(14px,2.5vw,34px) !important; }
+.nav-links a { color: var(--ink) !important; font-size: 10px !important; letter-spacing: .12em !important; font-weight: 700 !important; }
+.nav-links a:hover { color: #667b21 !important; }
+.nav-links .nav-contact { background: var(--ink) !important; color: var(--paper) !important; border: 1px solid var(--ink) !important; padding: 12px 18px !important; }
+.menu-toggle { color: var(--ink) !important; border-color: var(--line) !important; }
+#home { min-height: min(790px, calc(100svh - 78px)); display: flex; align-items: center; padding: clamp(74px,10vw,140px) 0 clamp(70px,9vw,120px) !important; background: var(--paper) !important; }
+.hero { display: grid !important; grid-template-columns: minmax(0,1.3fr) minmax(260px,.7fr) !important; align-items: center !important; gap: clamp(42px,8vw,120px) !important; }
+.eyebrow, .mono { font-family: var(--font-body) !important; font-size: 10px !important; font-weight: 700 !important; letter-spacing: .16em !important; color: #6a704f !important; }
+.hero h1 { max-width: 850px; margin: 26px 0 28px !important; font-family: var(--font-display) !important; font-size: clamp(64px,9.5vw,132px) !important; font-weight: 500 !important; line-height: .91 !important; letter-spacing: -.075em !important; color: var(--ink) !important; }
+.hero h1 em { color: #727e45; font-weight: 400; }
+.hero .lede { max-width: 590px !important; font-size: clamp(16px,1.45vw,19px) !important; line-height: 1.75 !important; color: #55594f !important; }
+.availability-note { color: #4e5840 !important; font-size: 12px !important; margin-top: 25px !important; }
+.availability-dot { background: #829a3d !important; box-shadow: 0 0 0 4px rgba(130,154,61,.14) !important; }
+.hero-actions { margin-top: 30px !important; gap: 12px !important; }
+.button { border: 1px solid var(--ink) !important; border-radius: 0 !important; background: transparent !important; color: var(--ink) !important; padding: 15px 20px !important; font-size: 11px !important; letter-spacing: .04em !important; font-weight: 700 !important; }
+.button.primary { background: var(--ink) !important; color: var(--paper) !important; }
+.button:hover { background: var(--accent) !important; color: var(--ink) !important; border-color: var(--accent) !important; transform: translateY(-2px); }
+.hero-social { margin-top: 36px !important; gap: 18px !important; }
+.hero-social a { color: var(--ink) !important; opacity: .7; }
+.hero-social a:hover { opacity: 1; color: #71843a !important; }
+.portrait-frame { max-width: 370px !important; margin-left: auto !important; aspect-ratio: 4/5 !important; border-radius: 0 !important; background: var(--paper-deep) !important; border: 1px solid var(--line) !important; padding: 12px !important; transform: rotate(2deg); box-shadow: 14px 14px 0 var(--accent) !important; }
+.portrait-frame img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.72); }
+section { padding: clamp(78px,10vw,132px) 0 !important; }
+.dark-section { background: var(--dark) !important; color: var(--paper) !important; }
+.dark-section .eyebrow, .dark-section .mono { color: var(--accent) !important; }
+.about-copy { max-width: 1000px !important; }
+.about-layout { display: block !important; }
+.about-content { max-width: 850px; }
+.about-content h2, section h2 { font-family: var(--font-display) !important; font-size: clamp(42px,6.5vw,78px) !important; font-weight: 400 !important; letter-spacing: -.065em !important; line-height: 1.02 !important; max-width: 900px; margin: 20px 0 28px !important; }
+.about-paragraphs { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 30px !important; max-width: 850px; }
+.about-paragraphs p { color: var(--dark-muted) !important; font-size: 15px !important; line-height: 1.85 !important; }
+.about-meta { border-top: 1px solid rgba(255,255,255,.2) !important; padding-top: 22px !important; margin-top: 38px !important; gap: 26px !important; }
+.about-meta-item { color: var(--paper) !important; font-size: 11px !important; letter-spacing: .04em; }
+section:not(.dark-section) h2 { color: var(--ink) !important; }
+.section-intro { max-width: 600px !important; color: var(--muted) !important; font-size: 15px !important; line-height: 1.8 !important; margin: 0 0 44px !important; }
+.service-grid { display: grid !important; grid-template-columns: repeat(3,minmax(0,1fr)) !important; gap: 0 !important; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.info-card { background: transparent !important; border: 0 !important; border-right: 1px solid var(--line) !important; border-radius: 0 !important; padding: 30px clamp(18px,2.7vw,38px) 34px !important; box-shadow: none !important; }
+.info-card:first-child { padding-left: 0 !important; }
+.info-card:last-child { border-right: 0 !important; padding-right: 0 !important; }
+.service-label, .collection-index, .collection-preview { color: #788347 !important; font-size: 9px !important; font-weight: 700 !important; letter-spacing: .14em !important; }
+.info-card h3 { font-family: var(--font-display) !important; font-size: clamp(25px,2.7vw,34px) !important; font-weight: 400 !important; letter-spacing: -.045em !important; line-height: 1.12 !important; margin: 24px 0 14px !important; }
+.info-card p, .service-list { color: var(--muted) !important; font-size: 13px !important; line-height: 1.8 !important; }
+.service-list { padding-left: 17px !important; margin: 20px 0 28px !important; }
+.service-list li { padding: 4px 0 !important; }
+.info-card .button { margin-top: auto; }
+.work-category { border-top: 1px solid var(--line) !important; border-bottom: 1px solid var(--line) !important; }
+.collection-toggle { padding: 26px 0 !important; border: 0 !important; background: transparent !important; }
+.collection-title { font-family: var(--font-display) !important; font-size: clamp(27px,4vw,44px) !important; letter-spacing: -.05em !important; color: var(--ink) !important; }
+.collection-description { color: var(--muted) !important; max-width: 600px !important; }
+.collection-toggle-icon { border: 1px solid var(--line) !important; border-radius: 50% !important; }
+.collection-panel { background: transparent !important; }
+.collection-controls { justify-content: flex-end !important; padding: 10px 0 20px !important; }
+.collection-arrow { border: 1px solid var(--line) !important; background: transparent !important; color: var(--ink) !important; border-radius: 50% !important; }
+.projects.web-projects { display: grid !important; grid-template-columns: repeat(3,minmax(0,1fr)) !important; gap: 20px !important; overflow: visible !important; }
+.project-row { display: flex !important; flex-direction: column !important; min-width: 0 !important; background: #eae6dc !important; border: 1px solid var(--line) !important; border-radius: 0 !important; overflow: hidden !important; }
+.project-media { aspect-ratio: 16/10 !important; overflow: hidden !important; background: #d9d6cd !important; }
+.project-media img { width: 100% !important; height: 100% !important; object-fit: cover !important; transition: transform .6s cubic-bezier(.2,.7,.2,1), filter .6s !important; filter: saturate(.82); }
+.project-row:hover .project-media img { transform: scale(1.035); filter: saturate(1); }
+.project-info { padding: 24px !important; }
+.project-status { color: #53652d !important; border: 1px solid rgba(83,101,45,.35) !important; background: transparent !important; border-radius: 0 !important; font-size: 9px !important; text-transform: uppercase; letter-spacing: .12em; }
+.project-info h3 { font-family: var(--font-display) !important; font-size: 27px !important; letter-spacing: -.04em !important; font-weight: 400 !important; margin: 15px 0 10px !important; }
+.project-description { color: var(--muted) !important; font-size: 13px !important; line-height: 1.75 !important; }
+.project-details { border-top: 1px solid var(--line) !important; margin-top: 20px !important; padding-top: 14px !important; }
+.project-detail { display: flex !important; flex-direction: column !important; gap: 4px !important; margin: 0 0 12px !important; font-size: 11px !important; }
+.project-detail span:first-child { color: #7a7e70 !important; text-transform: uppercase; letter-spacing: .1em; font-size: 9px !important; }
+.project-detail span:last-child { color: var(--ink) !important; }
+.project-link { color: var(--ink) !important; border-bottom: 1px solid var(--ink) !important; display: inline-flex; margin-top: 12px; padding-bottom: 5px; font-size: 11px !important; font-weight: 700; }
+#toolkit { background: var(--paper-deep) !important; }
+.skills-intro { margin-bottom: 40px !important; }
+.capability-grid { display: grid !important; grid-template-columns: repeat(3,minmax(0,1fr)) !important; gap: 0 !important; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.skill-capability { background: transparent !important; border: 0 !important; border-right: 1px solid var(--line) !important; border-radius: 0 !important; padding: 28px !important; }
+.skill-capability:first-child { padding-left: 0 !important; }
+.skill-capability:last-child { border-right: 0 !important; padding-right: 0 !important; }
+.capability-heading { gap: 12px !important; align-items: flex-start !important; }
+.capability-icon { color: #6d7e37 !important; }
+.capability-heading h3 { font-family: var(--font-display) !important; font-size: 24px !important; font-weight: 400 !important; letter-spacing: -.04em; }
+.capability-summary { color: var(--muted) !important; font-size: 13px !important; line-height: 1.8 !important; }
+.capability-skills li { background: transparent !important; border: 1px solid var(--line) !important; border-radius: 0 !important; color: var(--ink) !important; font-size: 10px !important; }
+.tools-block { margin-top: 55px !important; border-top: 1px solid var(--line) !important; padding-top: 25px !important; }
+.tools-heading h3 { font-family: var(--font-display) !important; font-size: 30px !important; font-weight: 400 !important; }
+.tools-heading p, .tools-group h4 { color: var(--muted) !important; }
+.tools-list li { background: transparent !important; border: 1px solid var(--line) !important; border-radius: 0 !important; color: var(--ink) !important; }
+.skills-next { border-top: 1px solid var(--line) !important; color: var(--muted) !important; margin-top: 34px !important; padding-top: 18px !important; }
+.contact-grid { align-items: start !important; gap: clamp(40px,8vw,120px) !important; }
+.contact-cta h2 { color: var(--paper) !important; font-family: var(--font-display) !important; font-size: clamp(46px,7vw,82px) !important; line-height: .98 !important; letter-spacing: -.06em !important; }
+.contact-cta > p:not(.eyebrow) { color: var(--dark-muted) !important; line-height: 1.8 !important; }
+.contact-form-wrap { background: transparent !important; border: 1px solid rgba(255,255,255,.2) !important; border-radius: 0 !important; padding: clamp(22px,4vw,42px) !important; }
+.contact-form-wrap label { color: var(--paper) !important; font-size: 11px !important; letter-spacing: .04em; }
+.contact-form-wrap input, .contact-form-wrap select, .contact-form-wrap textarea { background: rgba(255,255,255,.06) !important; border: 1px solid rgba(255,255,255,.22) !important; border-radius: 0 !important; color: var(--paper) !important; }
+.contact-form-wrap input::placeholder, .contact-form-wrap textarea::placeholder { color: #9da394 !important; }
+.contact-form-wrap select option { color: var(--ink); }
+.form-note { color: #aeb4a5 !important; }
+.form-note a { color: var(--accent) !important; }
+footer, .site-footer { background: #11150f !important; color: var(--paper) !important; }
+.back-top { border-radius: 0 !important; background: var(--accent) !important; color: var(--ink) !important; }
+@media (max-width: 900px) {
+  .hero { grid-template-columns: minmax(0,1fr) minmax(200px,.55fr) !important; gap: 38px !important; }
+  .projects.web-projects { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+  .service-grid, .capability-grid { grid-template-columns: 1fr 1fr !important; }
+  .info-card:nth-child(2), .skill-capability:nth-child(2) { border-right: 0 !important; padding-right: 0 !important; }
+  .info-card:nth-child(3), .skill-capability:nth-child(3) { grid-column: 1/-1; border-top: 1px solid var(--line) !important; border-right: 0 !important; padding-left: 0 !important; }
+}
+@media (max-width: 640px) {
+  .wrap { width: calc(100% - 40px) !important; }
+  .nav { min-height: 68px !important; }
+  #home { min-height: auto; padding: 75px 0 70px !important; }
+  .hero { grid-template-columns: 1fr !important; gap: 44px !important; }
+  .hero h1 { font-size: clamp(60px,17vw,92px) !important; }
+  .portrait-frame { width: min(74%,300px); margin: 0 auto 15px !important; }
+  .about-paragraphs { grid-template-columns: 1fr !important; gap: 14px !important; }
+  .service-grid, .capability-grid { grid-template-columns: 1fr !important; }
+  .info-card, .skill-capability, .info-card:first-child, .skill-capability:first-child, .info-card:last-child, .skill-capability:last-child { border-right: 0 !important; border-bottom: 1px solid var(--line) !important; padding: 26px 0 !important; }
+  .info-card:last-child, .skill-capability:last-child { border-bottom: 0 !important; }
+  .info-card:nth-child(3), .skill-capability:nth-child(3) { grid-column: auto !important; border-top: 0 !important; }
+  .projects.web-projects { grid-template-columns: 1fr !important; gap: 18px !important; }
+  .project-info { padding: 20px !important; }
+  .contact-grid { grid-template-columns: 1fr !important; }
+  .nav-links { background: var(--paper) !important; border: 1px solid var(--line) !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+</style>
 </head>
 
 <body>
@@ -1234,9 +1378,9 @@
     <section id="home">
       <div class="wrap hero">
         <div>
-          <p class="mono eyebrow">WORDPRESS WEBSITES · WEB DEVELOPMENT</p>
-          <h1><span>Web Developer</span></h1>
-          <p class="lede">I build professional websites that help businesses present their services, reach customers and grow online. I’m expanding my services into WordPress while continuing to develop my skills in modern web technologies.</p>
+          <p class="mono eyebrow">INDEPENDENT WEB DEVELOPER · BLANTYRE, MALAWI</p>
+          <h1><span>Websites with</span><br><em>purpose.</em></h1>
+          <p class="lede">I design and build thoughtful, responsive websites that help businesses look credible, communicate clearly and connect with customers. From custom-built websites to WordPress, I turn business needs into useful digital experiences.</p>
           <p class="availability-note"><span class="availability-dot" aria-hidden="true"></span>Available for freelance projects and opportunities</p>
           <div class="hero-actions">
             <a class="button primary" href="#development">View My Work <span class="project-arrow" aria-hidden="true">↗</span></a>
@@ -1271,24 +1415,24 @@
         <div class="about-layout">
           <div class="about-content">
             <p class="mono eyebrow about-eyebrow">ABOUT ME</p>
-            <h2>Building websites for businesses.</h2>
+            <h2>Good websites make business easier to understand.</h2>
             <div class="about-paragraphs">
-              <p>I’m a web developer focused on creating practical, responsive digital experiences for businesses. I enjoy turning ideas into clear, accessible websites that help organisations communicate what they do and connect with their customers.</p>
-              <p>I work across business websites, WordPress development and modern web applications. I’m continuing to strengthen my technical skills through hands-on projects, while focusing on delivering useful, well-presented websites for clients.</p>
+              <p>I’m a web developer based in Blantyre, Malawi. I focus on building clear, modern and responsive websites for businesses, professionals and organisations.</p>
+              <p>My work combines frontend development with WordPress website creation. I care about structure, usability and the small details that make a website feel considered. My goal is simple: create websites that look professional and help visitors take the next step.</p>
             </div>
             <ul class="about-meta" aria-label="Professional details">
               <li class="about-meta-item">
                 <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
                   <path d="M3 7.5 10 4l7 3.5-7 3.5-7-3.5ZM5 9v4.5c2.8 2.2 7.2 2.2 10 0V9M17 8v5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
-                <span>Web &amp; WordPress Development</span>
+                <span>Web Development &amp; WordPress</span>
               </li>
               <li class="about-meta-item">
                 <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
                   <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.4"/>
                   <path d="m6.8 10.1 2.1 2.1 4.5-4.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
-                <span>Open to Opportunities</span>
+                <span>Available for selected projects</span>
               </li>
             </ul>
           </div>
@@ -1300,7 +1444,7 @@
       <div class="wrap">
         <p class="mono eyebrow">WHAT I CAN HELP WITH / 01</p>
         <h2>Websites built around your business.</h2>
-        <p class="section-intro">Practical website services for businesses and organisations that want a clear, professional presence online.</p>
+        <p class="section-intro">A focused set of services for businesses that need a stronger, more useful presence online.</p>
 
         <div class="two-cards service-grid">
           <article class="info-card">
@@ -1317,14 +1461,14 @@
           </article>
 
           <article class="info-card">
-            <span class="service-label">02 / EXPANDING SERVICE</span>
+            <span class="service-label">02 / WORDPRESS</span>
             <h3>WordPress Website Development</h3>
-            <p>WordPress websites for clients who want a familiar platform to manage pages and update website content. I’m currently expanding this service and taking on suitable, clearly scoped projects.</p>
+            <p>Flexible WordPress websites that make it easier to manage pages, publish updates and keep your business information current.</p>
             <ul class="service-list">
-              <li>WordPress setup</li>
-              <li>Theme and page customisation</li>
-              <li>Essential pages and contact forms</li>
-              <li>Basic content management guidance</li>
+              <li>WordPress installation and setup</li>
+              <li>Theme and page customization</li>
+              <li>Plugin configuration and contact forms</li>
+              <li>Website handover and editing guidance</li>
             </ul>
             <a class="button" href="#contact">Discuss a WordPress site <span class="project-arrow" aria-hidden="true">↗</span></a>
           </article>
@@ -1349,14 +1493,14 @@
       <div class="wrap">
         <p class="mono eyebrow">SELECTED WORK / 02</p>
         <h2>Projects built to be useful.</h2>
-        <p class="section-intro">Business websites and modern web projects shaped around practical needs.</p>
+        <p class="section-intro">A selection of business websites designed to present services clearly and make it easier for customers to get in touch.</p>
 
         <div id="web-projects" class="work-category">
           <button class="collection-toggle" id="webCollectionToggle" type="button" aria-expanded="true" aria-controls="webCollectionPanel">
             <span class="collection-toggle-copy">
               <span class="collection-index">01 / WEB DEVELOPMENT</span>
-              <span class="collection-title">Websites for businesses.</span>
-              <span class="collection-description">Professional business websites, including WordPress builds, that help organisations present their services and connect with customers.</span>
+              <span class="collection-title">Selected website projects.</span>
+              <span class="collection-description">A closer look at business websites built around each organisation’s services, audience and customer journey.</span>
               <span class="collection-preview">03 PROJECTS <span aria-hidden="true">·</span> BUSINESS &amp; COMPANY WEBSITES</span>
             </span>
             <span class="collection-toggle-icon" aria-hidden="true"><span></span><span></span></span>
@@ -1427,8 +1571,8 @@
       <div class="wrap">
         <header class="skills-intro">
           <p class="mono eyebrow">CAPABILITIES / 03</p>
-          <h2>Skills &amp; Technical Capabilities</h2>
-          <p class="section-intro">My skills combine hands-on web development, modern frontend technologies and foundational IT support.</p>
+          <h2>Tools behind the work.</h2>
+          <p class="section-intro">The technologies and practical capabilities I use to design, build and deliver websites.</p>
         </header>
 
         <div class="capability-grid">
@@ -1436,43 +1580,20 @@
             <header class="capability-heading">
               <span class="capability-icon" aria-hidden="true">
                 <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="m11 9-7 7 7 7M21 9l7 7-7 7M18.5 5l-5 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M16 3.5c-6.9 0-12.5 5.6-12.5 12.5S9.1 28.5 16 28.5 28.5 22.9 28.5 16 22.9 3.5 16 3.5Z" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M9.2 8.2 16 28M22.8 8.2 16 28M4 16h24M7 9.5h18M7 22.5h18" stroke="currentColor" stroke-width="1.2"/>
                 </svg>
               </span>
-              <h3>01 / Web Development</h3>
+              <h3>02 / WordPress Development</h3>
             </header>
-            <p class="capability-summary">Building responsive websites and browser-based applications, translating ideas and designs into accessible interfaces and useful user experiences.</p>
-            <ul class="capability-skills" aria-label="Web development capabilities">
-              <li>JavaScript</li>
-              <li>React</li>
-              <li>TypeScript</li>
-              <li>HTML5 &amp; CSS3</li>
-              <li>Responsive Design</li>
-              <li>Frontend Development</li>
-              <li>UI Implementation</li>
-            </ul>
-          </article>
-
-          
-
-          <article class="skill-capability">
-            <header class="capability-heading">
-              <span class="capability-icon" aria-hidden="true">
-                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect x="4" y="5" width="24" height="17" rx="1" stroke="currentColor" stroke-width="1.5"/>
-                  <path d="M11 27h10M16 22v5M9 10h14M9 14h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                </svg>
-              </span>
-              <h3>02 / IT &amp; Technical Support</h3>
-            </header>
-            <p class="capability-summary">Supporting everyday computing needs through foundational knowledge of computer systems, networking and practical troubleshooting.</p>
-            <ul class="capability-skills" aria-label="IT and technical support capabilities">
-              <li>Computer Systems</li>
-              <li>Networking Fundamentals</li>
-              <li>Windows Troubleshooting</li>
-              <li>Software Installation</li>
-              <li>Software Configuration</li>
-              <li>Technical Support</li>
+            <p class="capability-summary">Creating manageable websites with WordPress, configuring themes and plugins, and shaping pages around each business’s content and goals.</p>
+            <ul class="capability-skills" aria-label="WordPress capabilities">
+              <li>WordPress Setup</li>
+              <li>Theme Customization</li>
+              <li>Page Building</li>
+              <li>Plugin Configuration</li>
+              <li>Content Management</li>
+              <li>Website Updates</li>
             </ul>
           </article>
 
@@ -1484,7 +1605,7 @@
                   <path d="m10 16 4 4 8-9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </span>
-              <h3>03 / Professional Capabilities</h3>
+              <h3>03 / How I Work</h3>
             </header>
             <p class="capability-summary">Approaching projects with curiosity and a practical mindset, learning new tools, researching problems and working towards clear, useful outcomes.</p>
             <ul class="capability-skills" aria-label="Professional capabilities">
@@ -1514,7 +1635,7 @@
         </section>
 
         <div class="skills-next">
-          <p><strong>Currently learning</strong> — Python, with a growing interest in AI, data science and software development.</p>
+          <p><strong>Always improving</strong> — refining my frontend workflow and expanding my WordPress development capabilities.</p>
           
         </div>
       </div>
@@ -1524,9 +1645,9 @@
         <div class="contact-grid">
           <div class="contact-cta">
             <p class="mono eyebrow">START A CONVERSATION</p>
-            <h2>Have a project in mind?</h2>
-            <p>Tell me a little about your business and what you need your website to do. I’ll get back to you to discuss the next steps.</p>
-            <p class="contact-location">Based in Malawi · Available for remote projects</p>
+            <h2>Let’s make your next website happen.</h2>
+            <p>Have a business website in mind, need a WordPress site or want to improve an existing website? Tell me what you’re working on and let’s discuss it.</p>
+            <p class="contact-location">Blantyre, Malawi · Available for local and remote projects</p>
             <p class="form-note">Prefer email? <a href="mailto:wbmlauzi@gmail.com">wbmlauzi@gmail.com</a></p>
           </div>
 
