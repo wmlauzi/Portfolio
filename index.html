@@ -1391,6 +1391,16 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
     @media (min-width:640px) and (max-width:1023px) { .projects.web-projects { grid-template-columns:repeat(2,minmax(0,1fr)) !important; } }
     @media (max-width:639px) { .projects.web-projects { grid-template-columns:minmax(0,1fr) !important; gap:16px !important; } .projects.web-projects .project-info { padding:18px; } }
 
+  
+    /* Remove all legacy project drawer controls and their visual remnants. */
+    .collection-toggle,
+    .collection-toggle-icon,
+    .collection-controls,
+    .collection-arrows,
+    .collection-arrow { display:none !important; }
+    .collection-panel,
+    .collection-panel-inner { display:contents !important; opacity:1 !important; overflow:visible !important; }
+
   </style>
 </head>
 
