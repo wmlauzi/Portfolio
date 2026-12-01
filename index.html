@@ -1401,7 +1401,30 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
     .collection-panel,
     .collection-panel-inner { display:contents !important; opacity:1 !important; overflow:visible !important; }
 
-  </style>
+  
+    /* Tighten the hero so the headline and next section feel connected. */
+    #home {
+      min-height: min(700px, calc(100svh - 78px)) !important;
+      padding: clamp(54px, 7vw, 88px) 0 clamp(48px, 6vw, 76px) !important;
+    }
+    .hero { gap: clamp(34px, 6vw, 76px) !important; }
+    .hero h1 { margin-top: 18px !important; margin-bottom: 20px !important; }
+    .hero .lede { margin-top: 0 !important; }
+    .hero .availability-note { margin-top: 18px !important; }
+    .hero-actions { margin-top: 22px !important; }
+    .hero-social { margin-top: 24px !important; }
+
+    @media (max-width: 700px) {
+      #home { min-height: auto !important; padding: 48px 0 54px !important; }
+      .hero { gap: 28px !important; }
+      .portrait-frame { margin-bottom: 6px !important; }
+      .hero h1 { margin-top: 14px !important; margin-bottom: 16px !important; }
+      .hero .availability-note { margin-top: 14px !important; }
+      .hero-actions { margin-top: 18px !important; }
+      .hero-social { margin-top: 18px !important; }
+    }
+
+</style>
 </head>
 
 <body>
