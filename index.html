@@ -2564,7 +2564,7 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
               <li>Responsive layouts for mobile and desktop</li>
               <li>Clear contact and enquiry paths</li>
             </ul>
-            <a class="button primary" href="#contact">Discuss a business website <span class="project-arrow" aria-hidden="true">↗</span></a>
+            <a class="button primary" href="#contact" data-subject="Business website enquiry">Discuss a business website <span class="project-arrow" aria-hidden="true">↗</span></a>
           </article>
 
           <article class="info-card">
@@ -2578,7 +2578,7 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
               <li>Page building and plugin configuration</li>
               <li>Contact forms and content editing guidance</li>
             </ul>
-            <a class="button" href="#contact">Discuss a WordPress site <span class="project-arrow" aria-hidden="true">↗</span></a>
+            <a class="button" href="#contact" data-subject="WordPress website enquiry">Discuss a WordPress site <span class="project-arrow" aria-hidden="true">↗</span></a>
           </article>
 
           <article class="info-card">
@@ -2592,7 +2592,7 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
               <li>Focused calls to action</li>
               <li>Mobile-friendly page layouts</li>
             </ul>
-            <a class="button" href="#contact">Plan a landing page <span class="project-arrow" aria-hidden="true">↗</span></a>
+            <a class="button" href="#contact" data-subject="Landing page enquiry">Plan a landing page <span class="project-arrow" aria-hidden="true">↗</span></a>
           </article>
 
           <article class="info-card">
@@ -2606,7 +2606,7 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
               <li>Basic website fixes</li>
               <li>Responsive display checks</li>
             </ul>
-            <a class="button" href="#contact">Request website support <span class="project-arrow" aria-hidden="true">↗</span></a>
+            <a class="button" href="#contact" data-subject="Website updates and maintenance enquiry">Request website support <span class="project-arrow" aria-hidden="true">↗</span></a>
           </article>
         </div>
       </div>
@@ -2797,15 +2797,16 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
                   <option value="">Select a service</option>
                   <option value="Business website enquiry">Business website</option>
                   <option value="WordPress website enquiry">WordPress website</option>
+                  <option value="Landing page enquiry">Landing page</option>
                   <option value="Website updates and maintenance enquiry">Website updates or maintenance</option>
-                  <option value="Other project enquiry">Something else</option>
+                  <option value="Other project enquiry">Something else / not sure yet</option>
                 </select>
               </label>
               <label for="contactMessage">Tell me about your project
-                <textarea id="contactMessage" name="message" rows="5" placeholder="What does your business do, and what would you like your website to achieve?" required></textarea>
+                <textarea id="contactMessage" name="message" rows="5" placeholder="A little about your business, what you need, and any timing or features you have in mind..." required></textarea>
               </label>
-              <button class="button primary" type="submit">Prepare email <span class="project-arrow" aria-hidden="true">↗</span></button>
-              <p class="form-note">This form opens your email application with your message ready to send. It does not submit or store your details on this website.</p>
+              <button class="button primary" type="submit">Continue to email <span class="project-arrow" aria-hidden="true">↗</span></button>
+              <p class="form-note">Your email application will open with the enquiry details filled in. Review the message and press Send there. This website does not store or send form submissions.</p>
               <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
             </form>
           </div>
