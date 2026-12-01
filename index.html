@@ -1789,7 +1789,168 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
       }
       .web-projects .project-media img { transition: none !important; }
     }
-</style>
+
+    /* About section — editorial profile layout */
+    #about.about-editorial {
+      padding-block: clamp(76px, 9vw, 124px) !important;
+      background: var(--paper) !important;
+      color: var(--ink) !important;
+      overflow: hidden;
+    }
+    #about.about-editorial .wrap { max-width: 1160px; }
+    #about .about-editorial-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(300px, .78fr);
+      gap: clamp(42px, 7vw, 100px);
+      align-items: start;
+    }
+    #about .about-kicker-row, #about .about-specifications-heading {
+      display: flex; align-items: center; justify-content: space-between; gap: 18px;
+      padding-bottom: 14px; border-bottom: 1px solid var(--line);
+    }
+    #about .about-kicker { margin: 0; color: var(--mute); }
+    #about .about-reference { color: var(--mute); font-size: 10px; }
+    #about .about-title-block { padding-top: clamp(30px, 4vw, 48px); }
+    #about .about-title-block h2 {
+      max-width: 13ch; margin: 0 0 22px !important;
+      color: var(--ink) !important;
+      font-family: "DM Serif Display", Georgia, serif !important;
+      font-size: clamp(44px, 5.4vw, 72px) !important;
+      font-weight: 400 !important; line-height: 1.04 !important;
+      letter-spacing: -.045em !important;
+    }
+    #about .about-title-block h2 span {
+      display: inline;
+      background: linear-gradient(transparent 70%, var(--lime) 70% 91%, transparent 91%);
+    }
+    #about .about-subtitle { margin: 0; color: var(--mute); font-size: 10px; letter-spacing: .11em; }
+    #about .about-editorial-body {
+      display: grid; gap: 18px; max-width: 620px; margin-top: 38px;
+    }
+    #about .about-editorial-body p {
+      max-width: none !important; margin: 0 !important;
+      color: #55585e !important; font-size: 15px !important; line-height: 1.9 !important;
+    }
+    #about .about-editorial-body .about-lead {
+      padding-left: 20px; border-left: 2px solid var(--lime);
+      color: var(--ink) !important; font-size: 17px !important; line-height: 1.8 !important;
+    }
+    #about .about-education {
+      display: flex; align-items: flex-start; gap: 16px;
+      margin-top: 34px; padding: 22px;
+      background: #ebe8df; border: 1px solid rgba(23,25,31,.07);
+    }
+    #about .about-education-icon {
+      display: grid; width: 38px; height: 38px; flex: 0 0 38px; place-items: center;
+      background: var(--lime); color: var(--ink);
+    }
+    #about .about-education-icon svg { width: 21px; height: 21px; }
+    #about .about-small-label { color: #65704e; font-size: 10px; letter-spacing: .09em; }
+    #about .about-education h3 {
+      margin: 7px 0 4px; font: 600 20px/1.25 var(--heading); letter-spacing: -.025em;
+    }
+    #about .about-education p { margin: 0 !important; color: #666960 !important; font-size: 12px !important; line-height: 1.6 !important; }
+    #about .about-education p span { padding-inline: 5px; color: #8b8d83; }
+    #about .about-meta {
+      display: flex; flex-wrap: wrap; gap: 12px 22px;
+      margin: 28px 0 0; padding: 20px 0 0;
+      border-top: 1px solid var(--line); list-style: none;
+    }
+    #about .about-meta li {
+      display: inline-flex; align-items: center; gap: 9px;
+      color: #666a70; font: 10px/1.5 var(--mono); letter-spacing: .025em;
+    }
+    #about .about-meta-mark { width: 7px; height: 7px; background: #8da94a; transform: rotate(45deg); }
+    #about .about-editorial-aside { padding-top: 48px; }
+    #about .about-portrait-frame {
+      position: relative; padding: 12px; background: #e9e6dd;
+      border: 1px solid rgba(23,25,31,.12); box-shadow: 14px 14px 0 var(--lime);
+    }
+    #about .about-portrait-top, #about .about-portrait-caption {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      color: #62665f; font-size: 9px; letter-spacing: .06em;
+    }
+    #about .about-portrait-top { padding: 2px 2px 12px; }
+    #about .about-portrait-top span:first-child { display: inline-flex; align-items: center; gap: 8px; }
+    #about .about-portrait-top i { width: 7px; height: 7px; display: inline-block; background: #8da94a; border-radius: 50%; }
+    #about .about-portrait-image { position: relative; aspect-ratio: 4/5; overflow: hidden; background: #d9d8d0; }
+    #about .about-portrait-image img {
+      display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 38%;
+      filter: grayscale(100%) contrast(1.04); transition: filter 500ms ease, transform 700ms cubic-bezier(.2,.7,.2,1);
+    }
+    #about .about-portrait-frame:hover .about-portrait-image img { filter: grayscale(15%) contrast(1.02); transform: scale(1.025); }
+    #about .about-monogram {
+      position: absolute; right: 14px; bottom: 14px; display: grid; width: 54px; height: 54px; place-items: center;
+      background: rgba(23,25,31,.94); color: var(--lime); font: 22px/1 "DM Serif Display", Georgia, serif;
+    }
+    #about .about-portrait-caption { padding: 13px 2px 1px; }
+    #about .about-quote {
+      position: relative; margin: 34px 0 0; padding: 24px 22px 22px 27px;
+      background: #ebe8df; border-left: 2px solid var(--lime);
+    }
+    #about .about-quote-mark { display: block; color: #7c963f; font: 42px/.8 Georgia, serif; }
+    #about .about-quote p {
+      margin: 8px 0 16px !important; color: var(--ink) !important;
+      font: italic 21px/1.45 "DM Serif Display", Georgia, serif !important;
+    }
+    #about .about-quote cite { color: #73776d; font-size: 9px; font-style: normal; letter-spacing: .07em; }
+    #about .about-specifications {
+      margin-top: clamp(70px, 9vw, 112px); padding: 28px clamp(22px, 4vw, 48px) 34px;
+      background: #ebe8df;
+    }
+    #about .about-specifications-heading { padding-bottom: 18px; color: #676b61; font-size: 10px; letter-spacing: .07em; }
+    #about .about-specifications-grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 28px; padding-top: 26px;
+    }
+    #about .about-spec-item { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+    #about .about-spec-item > span { color: #73776d; font-size: 9px; letter-spacing: .06em; }
+    #about .about-spec-item strong { color: var(--ink); font: 600 17px/1.3 var(--heading); letter-spacing: -.025em; }
+    #about .about-spec-item p { margin: 0 !important; color: #6b6e66 !important; font-size: 11px !important; line-height: 1.6 !important; }
+    #about .about-contact-strip {
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+      margin-top: 22px; padding: 24px 28px; background: var(--ink); color: var(--paper);
+    }
+    #about .about-contact-strip > div > span { color: var(--lime); font-size: 10px; letter-spacing: .08em; }
+    #about .about-contact-strip p { margin: 7px 0 0 !important; color: var(--paper) !important; font-size: 14px !important; }
+    #about .about-contact-strip a {
+      display: inline-flex; align-items: center; gap: 18px; flex: 0 0 auto;
+      padding: 12px 16px; background: var(--lime); color: var(--ink);
+      font: 600 11px var(--mono); text-decoration: none; transition: transform 220ms ease, box-shadow 220ms ease;
+    }
+    #about .about-contact-strip a:hover { transform: translate(-2px,-2px); box-shadow: 3px 3px 0 rgba(244,240,232,.55); }
+    @media (max-width: 900px) {
+      #about .about-editorial-grid { grid-template-columns: minmax(0,1fr) minmax(250px,.78fr); gap: 34px; }
+      #about .about-specifications-grid { grid-template-columns: repeat(2,minmax(0,1fr)); row-gap: 26px; }
+      #about .about-title-block h2 { font-size: clamp(42px,6vw,60px) !important; }
+    }
+    @media (max-width: 700px) {
+      #about.about-editorial { padding-block: 76px !important; }
+      #about .about-editorial-grid { grid-template-columns: 1fr; gap: 42px; }
+      #about .about-title-block { padding-top: 30px; }
+      #about .about-title-block h2 { max-width: 12ch; font-size: clamp(42px,10vw,58px) !important; }
+      #about .about-editorial-body { margin-top: 28px; gap: 15px; }
+      #about .about-editorial-body p { font-size: 14px !important; }
+      #about .about-editorial-body .about-lead { font-size: 16px !important; }
+      #about .about-editorial-aside { width: min(100%,430px); margin-inline: auto; padding-top: 0; }
+      #about .about-education { margin-top: 26px; padding: 18px; }
+      #about .about-specifications { margin-top: 64px; padding: 22px 18px 26px; }
+      #about .about-specifications-grid { gap: 22px 18px; }
+      #about .about-spec-item strong { font-size: 15px; }
+      #about .about-contact-strip { align-items: flex-start; flex-direction: column; padding: 22px; }
+    }
+    @media (max-width: 420px) {
+      #about .about-kicker-row, #about .about-specifications-heading { align-items: flex-start; flex-direction: column; gap: 7px; }
+      #about .about-reference { font-size: 9px; }
+      #about .about-specifications-grid { grid-template-columns: 1fr 1fr; gap: 20px 12px; }
+      #about .about-spec-item strong { font-size: 14px; }
+      #about .about-portrait-caption { align-items: flex-start; flex-direction: column; gap: 5px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #about .about-portrait-image img, #about .about-contact-strip a { transition: none !important; }
+      #about .about-portrait-frame:hover .about-portrait-image img, #about .about-contact-strip a:hover { transform: none !important; }
+    }
+
+  </style>
 </head>
 
 <body>
@@ -1867,32 +2028,103 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
       </div>
     </section>
 
-    <section class="dark-section" id="about" data-section-reveal>
-      <div class="wrap about-copy">
-        <div class="about-layout">
-          <div class="about-content">
-            <p class="mono eyebrow about-eyebrow">ABOUT ME</p>
-            <h2>Good websites make business easier to understand.</h2>
-            <div class="about-paragraphs">
-              <p>I’m a web developer based in Blantyre, Malawi. I focus on building clear, modern and responsive websites for businesses, professionals and organisations.</p>
-              <p>My work combines frontend development with WordPress website creation. I care about structure, usability and the small details that make a website feel considered. My goal is simple: create websites that look professional and help visitors take the next step.</p>
+    <section id="about" class="about-editorial" data-section-reveal>
+      <div class="wrap">
+        <div class="about-editorial-grid">
+          <div class="about-editorial-copy">
+            <div class="about-kicker-row">
+              <p class="mono eyebrow about-kicker">ABOUT ME / 01</p>
+              <span class="about-reference mono">PROFILE / BLANTYRE, MW</span>
             </div>
+
+            <div class="about-title-block">
+              <h2>Building websites that help businesses <span>move forward.</span></h2>
+              <p class="about-subtitle mono">WEB DEVELOPMENT &amp; WORDPRESS · BLANTYRE, MALAWI</p>
+            </div>
+
+            <div class="about-editorial-body">
+              <p class="about-lead">I'm Wanangwa Mlauzi, a Web Developer based in Blantyre, Malawi. I build modern, responsive and user-friendly websites that help businesses establish a professional online presence.</p>
+              <p>My work focuses on custom web development and WordPress development, combining thoughtful design with practical functionality.</p>
+              <p>I believe a good website should do more than look attractive. It should communicate clearly, provide a smooth user experience and help businesses connect with their customers.</p>
+            </div>
+
+            <div class="about-education">
+              <div class="about-education-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m3 9 9-5 9 5-9 5-9-5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7 11.2v5.1c3 2.2 7 2.2 10 0v-5.1M21 9v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <span class="about-small-label mono">CURRENT ACADEMIC FOCUS</span>
+                <h3>Computer Science</h3>
+                <p>DMI–St John the Baptist University <span>·</span> In progress</p>
+              </div>
+            </div>
+
             <ul class="about-meta" aria-label="Professional details">
-              <li class="about-meta-item">
-                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                  <path d="M3 7.5 10 4l7 3.5-7 3.5-7-3.5ZM5 9v4.5c2.8 2.2 7.2 2.2 10 0V9M17 8v5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <span>Web Development &amp; WordPress</span>
-              </li>
-              <li class="about-meta-item">
-                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                  <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.4"/>
-                  <path d="m6.8 10.1 2.1 2.1 4.5-4.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <span>Available for selected projects</span>
-              </li>
+              <li><span class="about-meta-mark" aria-hidden="true"></span>Custom Web Development</li>
+              <li><span class="about-meta-mark" aria-hidden="true"></span>WordPress Development</li>
+              <li><span class="about-meta-mark" aria-hidden="true"></span>Blantyre, Malawi</li>
             </ul>
           </div>
+
+          <aside class="about-editorial-aside" aria-label="Profile portrait and development philosophy">
+            <div class="about-portrait-frame">
+              <div class="about-portrait-top mono">
+                <span><i></i> WANANGWA MLAUZI</span>
+                <span>PROFILE / 01</span>
+              </div>
+              <div class="about-portrait-image">
+                <img src="assets/images/Profile-image.png" alt="Portrait of Wanangwa Mlauzi" loading="lazy" decoding="async">
+                <span class="about-monogram" aria-hidden="true">WM</span>
+              </div>
+              <div class="about-portrait-caption">
+                <span class="mono">BASED IN BLANTYRE, MALAWI</span>
+                <span class="mono">WEB DEVELOPER</span>
+              </div>
+            </div>
+
+            <blockquote class="about-quote">
+              <span class="about-quote-mark" aria-hidden="true">“</span>
+              <p>A good website should communicate a business's value and make it easy for customers to take the next step.</p>
+              <cite class="mono">WANANGWA MLAUZI / APPROACH</cite>
+            </blockquote>
+          </aside>
+        </div>
+
+        <div class="about-specifications">
+          <div class="about-specifications-heading">
+            <span class="mono">AT A GLANCE / 02</span>
+            <span class="mono">PROFESSIONAL PROFILE</span>
+          </div>
+          <div class="about-specifications-grid">
+            <div class="about-spec-item">
+              <span class="mono">01 / LOCATION</span>
+              <strong>Blantyre, Malawi</strong>
+              <p>Based in Malawi</p>
+            </div>
+            <div class="about-spec-item">
+              <span class="mono">02 / SPECIALIZATION</span>
+              <strong>Web Development</strong>
+              <p>Business websites and landing pages</p>
+            </div>
+            <div class="about-spec-item">
+              <span class="mono">03 / CMS</span>
+              <strong>WordPress</strong>
+              <p>Website development and customization</p>
+            </div>
+            <div class="about-spec-item">
+              <span class="mono">04 / EDUCATION</span>
+              <strong>Computer Science</strong>
+              <p>DMI–St John the Baptist University</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-contact-strip">
+          <div>
+            <span class="mono">HAVE A PROJECT IN MIND?</span>
+            <p>Let's discuss how a thoughtful website can support your business.</p>
+          </div>
+          <a href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
