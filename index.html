@@ -1376,7 +1376,22 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
   .footer-bottom { flex-wrap: wrap; }
 }
 
-</style>
+
+    /* Project cards remain visible in a responsive grid, not a drawer or carousel. */
+    .collection-heading { display:grid; gap:8px; padding:24px 0 28px; border-bottom:1px solid var(--line); }
+    .collection-heading .collection-toggle-copy { display:grid; gap:8px; }
+    .collection-heading .collection-title { font:600 clamp(27px,4vw,44px)/1.12 var(--heading); letter-spacing:-.04em; }
+    .collection-heading .collection-description { max-width:62ch; color:var(--mute); font-size:14px; }
+    .collection-heading .collection-preview { color:var(--mute); font:10px/1.5 var(--mono); letter-spacing:.045em; }
+    .projects.web-projects { display:grid !important; grid-template-columns:repeat(3,minmax(0,1fr)) !important; gap:20px !important; width:100%; overflow:visible !important; padding:28px 0 0 !important; margin:0 !important; }
+    .projects.web-projects .project-row { display:flex !important; min-width:0; min-height:0 !important; height:100%; flex-direction:column; padding:0 !important; border:1px solid var(--line) !important; background:var(--card) !important; }
+    .projects.web-projects .project-media { width:100%; aspect-ratio:16/10; max-height:none; }
+    .projects.web-projects .project-info { display:flex; flex:1; flex-direction:column; padding:22px; }
+    .projects.web-projects .project-link { align-self:flex-start; margin-top:auto; }
+    @media (min-width:640px) and (max-width:1023px) { .projects.web-projects { grid-template-columns:repeat(2,minmax(0,1fr)) !important; } }
+    @media (max-width:639px) { .projects.web-projects { grid-template-columns:minmax(0,1fr) !important; gap:16px !important; } .projects.web-projects .project-info { padding:18px; } }
+
+  </style>
 </head>
 
 <body>
@@ -1540,26 +1555,16 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
         <p class="section-intro">A selection of business websites designed to present services clearly and make it easier for customers to get in touch.</p>
 
         <div id="web-projects" class="work-category">
-          <button class="collection-toggle" id="webCollectionToggle" type="button" aria-expanded="true" aria-controls="webCollectionPanel">
+          <div class="collection-heading">
             <span class="collection-toggle-copy">
               <span class="collection-index">01 / WEB DEVELOPMENT</span>
               <span class="collection-title">Selected website projects.</span>
               <span class="collection-description">A closer look at business websites built around each organisation’s services, audience and customer journey.</span>
               <span class="collection-preview">03 PROJECTS <span aria-hidden="true">·</span> BUSINESS &amp; COMPANY WEBSITES</span>
             </span>
-            <span class="collection-toggle-icon" aria-hidden="true"><span></span><span></span></span>
-          </button>
-
-          
-          <div class="collection-panel is-expanded" id="webCollectionPanel" aria-hidden="false">
-            <div class="collection-panel-inner">
-              <div class="collection-controls">
-                <div class="collection-arrows">
-                  <button class="collection-arrow" type="button" data-scroll-prev aria-label="Scroll Web Development projects left" disabled><span aria-hidden="true">←</span></button>
-                  <button class="collection-arrow" type="button" data-scroll-next aria-label="Scroll Web Development projects right"><span aria-hidden="true">→</span></button>
-                </div>
-              </div>
-              <div class="projects web-projects" id="webProjects" role="region" aria-label="Web development project cards" tabindex="0">
+            
+          </div>
+          <div class="projects web-projects" id="webProjects">
             <article class="project-row" data-project-reveal>
               <div class="project-media"><img src="assets/images/projects/mizu-industrial-website.png" alt="MIZU INDUSTRIAL website homepage presenting biomass energy, briquettes and cooking stoves." width="1366" height="768" loading="lazy" decoding="async"></div>
               <div class="project-info">
@@ -1603,8 +1608,6 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
               </div>
             </article>
             
-          </div>
-            </div>
           </div>
         </div>
 
