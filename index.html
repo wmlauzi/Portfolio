@@ -1658,6 +1658,137 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
     @media (max-width: 700px) {
       .service-icon { width: 42px; height: 42px; margin-bottom: 18px; }
     }
+
+    /* Editorial project showcase: full-width alternating case-study rows, not cards. */
+    .web-projects {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1fr) !important;
+      gap: clamp(76px, 11vw, 144px) !important;
+      overflow: visible !important;
+      margin-top: clamp(42px, 6vw, 76px);
+    }
+    .web-projects .project-row {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1.25fr) minmax(260px, .75fr) !important;
+      grid-template-areas: "media info" !important;
+      align-items: center !important;
+      gap: clamp(30px, 6vw, 88px) !important;
+      min-width: 0 !important;
+      padding: 0 !important;
+      border: 0 !important;
+      background: transparent !important;
+      border-radius: 0 !important;
+      overflow: visible !important;
+      position: relative;
+    }
+    .web-projects .project-row:nth-child(even) {
+      grid-template-columns: minmax(260px, .75fr) minmax(0, 1.25fr) !important;
+      grid-template-areas: "info media" !important;
+    }
+    .web-projects .project-media {
+      grid-area: media !important;
+      width: 100% !important;
+      max-height: none !important;
+      aspect-ratio: 16 / 10 !important;
+      overflow: hidden !important;
+      background: #e4e0d7 !important;
+      border: 1px solid rgba(23,25,31,.12);
+      box-shadow: 16px 16px 0 rgba(23,25,31,.055);
+    }
+    .web-projects .project-media img {
+      width: 100% !important; height: 100% !important; object-fit: cover !important;
+      filter: saturate(.88);
+      transition: transform 900ms cubic-bezier(.2,.7,.2,1), filter 700ms ease !important;
+    }
+    .web-projects .project-row:hover .project-media img {
+      transform: scale(1.045) !important; filter: saturate(1);
+    }
+    .web-projects .project-info {
+      grid-area: info !important;
+      min-width: 0;
+      padding: 0 !important;
+      background: transparent !important;
+    }
+    .web-projects .project-tags {
+      display: flex; align-items: center; gap: 14px; margin-bottom: 24px;
+    }
+    .web-projects .project-index {
+      color: var(--fg); font: 11px var(--mono); letter-spacing: .08em;
+    }
+    .web-projects .project-status {
+      padding: 4px 8px !important;
+      border: 1px solid var(--line) !important;
+      background: transparent !important;
+      color: var(--mute) !important;
+      border-radius: 0 !important;
+      font: 10px var(--mono) !important;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    .web-projects .project-info h3 {
+      max-width: 12ch !important;
+      margin: 0 0 18px !important;
+      font: 500 clamp(34px, 4.2vw, 58px)/.98 var(--heading) !important;
+      letter-spacing: -.055em !important;
+    }
+    .web-projects .project-description {
+      max-width: 48ch; margin: 0 0 22px !important;
+      color: var(--mute); font-size: 15px; line-height: 1.8;
+    }
+    .web-projects .project-details {
+      gap: 9px; padding: 16px 0;
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .web-projects .project-detail {
+      grid-template-columns: minmax(90px, .65fr) 1.35fr;
+      gap: 12px; font-size: 12px;
+    }
+    .web-projects .project-link {
+      margin-top: 24px !important;
+      background: transparent !important;
+      border: 0 !important;
+      border-bottom: 1px solid var(--fg) !important;
+      padding: 8px 0 !important;
+      min-height: 40px;
+      font: 12px var(--mono) !important;
+      box-shadow: none !important;
+      transition: color 220ms ease, border-color 220ms ease !important;
+    }
+    .web-projects .project-link:hover {
+      color: #617b2d !important; border-color: var(--lime) !important;
+    }
+    .web-projects .project-row[data-project-reveal] .project-media,
+    .web-projects .project-row[data-project-reveal] .project-info {
+      transform: translateY(22px);
+      transition: transform 750ms cubic-bezier(.2,.7,.2,1);
+    }
+    .web-projects .project-row.is-visible .project-media,
+    .web-projects .project-row.is-visible .project-info {
+      transform: translateY(0);
+    }
+    .web-projects .project-row:nth-child(2) .project-media,
+    .web-projects .project-row:nth-child(2) .project-info { transition-delay: 70ms; }
+    .web-projects .project-row:nth-child(3) .project-media,
+    .web-projects .project-row:nth-child(3) .project-info { transition-delay: 120ms; }
+    @media (max-width: 800px) {
+      .web-projects { gap: 76px !important; }
+      .web-projects .project-row,
+      .web-projects .project-row:nth-child(even) {
+        grid-template-columns: minmax(0,1fr) !important;
+        grid-template-areas: "media" "info" !important;
+        gap: 30px !important;
+      }
+      .web-projects .project-media { box-shadow: 9px 9px 0 rgba(23,25,31,.055); }
+      .web-projects .project-info h3 { max-width: none !important; font-size: clamp(34px, 8vw, 48px) !important; }
+      .web-projects .project-tags { margin-bottom: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .web-projects .project-row[data-project-reveal] .project-media,
+      .web-projects .project-row[data-project-reveal] .project-info {
+        transform: none !important; transition: none !important;
+      }
+      .web-projects .project-media img { transition: none !important; }
+    }
 </style>
 </head>
 
@@ -1838,7 +1969,7 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
             <article class="project-row" data-project-reveal>
               <div class="project-media"><img src="assets/images/projects/mizu-industrial-website.png" alt="MIZU INDUSTRIAL website homepage presenting biomass energy, briquettes and cooking stoves." width="1366" height="768" loading="lazy" decoding="async"></div>
               <div class="project-info">
-                <div class="project-tags"><span class="project-status">Live</span></div>
+                <div class="project-tags"><span class="project-index">01 / 03</span><span class="project-status">Live website</span></div>
                 <h3>MIZU INDUSTRIAL</h3>
                 <p class="project-description">A company website for a business offering biomass-energy products, including briquettes and cooking stoves. The site gives visitors a clear introduction to the business and its product range.</p>
                 <div class="project-details">
@@ -1852,7 +1983,7 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
             <article class="project-row" data-project-reveal>
               <div class="project-media"><img src="assets/images/projects/keso-cleaning-services.jpg" alt="KESO Cleaning Services website showing its cleaning, catering and event decoration services." width="1280" height="960" loading="lazy" decoding="async"></div>
               <div class="project-info">
-                <div class="project-tags"><span class="project-status">Live</span></div>
+                <div class="project-tags"><span class="project-index">02 / 03</span><span class="project-status">Live website</span></div>
                 <h3>KESO Cleaning Services</h3>
                 <p class="project-description">A service-business website that brings KESO’s cleaning, catering and event-decoration offerings into one clear online presence, helping prospective customers understand the services available.</p>
                 <div class="project-details">
@@ -1866,7 +1997,7 @@ footer { padding-top: clamp(58px,8vw,90px) !important; }
             <article class="project-row" data-project-reveal>
               <div class="project-media"><img src="assets/images/projects/splashway-car-wash.jpg" alt="SplashWay Car Wash website showing its car wash services and WhatsApp enquiry option." width="1280" height="960" loading="lazy" decoding="async"></div>
               <div class="project-info">
-                <div class="project-tags"><span class="project-status">Live</span></div>
+                <div class="project-tags"><span class="project-index">03 / 03</span><span class="project-status">Live website</span></div>
                 <h3>SplashWay Car Wash</h3>
                 <p class="project-description">A focused website for a car-wash business, presenting its service offering in a simple format and giving potential customers a direct way to make contact.</p>
                 <div class="project-details">
