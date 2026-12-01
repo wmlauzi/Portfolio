@@ -1,6 +1,6 @@
 # Wanangwa Mlauzi — Portfolio
 
-Personal portfolio for Wanangwa Mlauzi, a web developer focused on professional business websites, WordPress website services and practical agritech systems.
+Personal portfolio for Wanangwa Mlauzi, a web developer focused on professional business websites, WordPress website services and modern frontend development.
 
 ## Built with
 
@@ -31,21 +31,16 @@ The `index.html` file is at the repository root. Keep the `assets/` directory al
 - Business website design and development
 - WordPress website design and development
 - Modern frontend development and web applications
-- Agritech systems and digital agriculture products
+- Responsive design and website maintenance
 
 ## Selected work
 
 ### Web development
+
 - [MIZU INDUSTRIAL](https://mizu-cooking-solutions.vercel.app/)
 - [KESO Cleaning Services](https://kesomw.vercel.app/)
 - [SplashWay Car Wash](https://sparkle-shine-wash.vercel.app/)
-- [iNest Agro](https://inestagro.vercel.app/)
-
-### Agritech products
-- [MaizePlan](https://maizeplan.vercel.app/)
-- [FarmMargin](https://farmmargin.vercel.app/)
-
-MaizePlan and FarmMargin are products developed under iNest Agro, an independent agritech company.
+- [iNest Agro website](https://inestagro.vercel.app/)
 
 ## Contact and profiles
 
